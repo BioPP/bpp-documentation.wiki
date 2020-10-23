@@ -40,7 +40,7 @@ bpp_dir=$HOME/local/bpp/dev/
 mkdir -p $bpp_dir/sources
 </pre>
 
-===== Getting the source files =====
+=== Getting the source files ===
 
 This is done with <tt>git</tt>. Git repository is available from [https://github.com/BioPP GitHub].
 
@@ -56,7 +56,7 @@ git clone https://github.com/BioPP/bpp-phyl
 
 At this point the <tt>sources</tt> directory should contain three subdirectories.
 
-===== Compiling and installing =====
+=== Compiling and installing ===
 
 All desired components must be compiled and installed successively, starting with <tt>bpp-core</tt> and <tt>bpp-seq</tt>. Repeat the following steps (example given for <tt>bpp-core</tt>) :
 <pre>
@@ -72,7 +72,7 @@ That's it ! The libraries are now installed. For more information on how to comp
 
 <!--  Explanation : CMake can be given internal variables using the <tt>-D</tt> option. The install directory is specified by the CMake <tt>CMAKE_INSTALL_PREFIX</tt> variable. Because our install directories are non-standard (eg. not <tt>/usr/local/lib</tt>), the CMake <tt>CMAKE_LIBRARY_PATH</tt> and <tt>CMAKE_INCLUDE_PATH</tt> variables must also be provided (this is actually dispensable for <tt>bpp-core</tt> given that it does not depend on the other components). -->
 
-===== Notes =====
+=== Notes ===
 * <i> Environment.</i> If you install lour libraries in a non standard directory, you should tell where the dynamic libraries are. For example, with bash shell, you can add in your <tt>.bashrc</tt>:
 <pre>
 export CPATH=$CPATH:path_to_the_library/include    # for compilation
@@ -84,7 +84,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:path_to_the_library  # for execution
 
 * On some systems, 64-bits libraries have to be installed in <tt>lib64/</tt> directories instead of just <tt>lib/</tt>. This can be achieved by passing the <tt>-DLIB_SUFFIX=64</tt> option to cmake.
 
-===== Staying up-to-date =====
+=== Staying up-to-date ===
 
 To update the libraries the basic procedure is :
 <pre>
