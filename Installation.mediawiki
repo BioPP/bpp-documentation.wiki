@@ -32,12 +32,12 @@ cmake
 </source>
 
 
-Installing Bio++ in a custom location greatly helps in compiling and running different programs depending on different Bio++ versions. This section therefore demonstrates how to download the sources in <tt>$HOME/local/bpp/dev/sources</tt> and install the libraries in <tt>$HOME/local/bpp/dev/lib</tt> and <tt>$HOME/local/bpp/dev/include</tt>.
+Installing Bio++ in a custom location greatly helps in compiling and running different programs depending on different Bio++ versions. This section therefore demonstrates how to download the sources in <tt>$HOME/devel/bpp</tt> and install the libraries in <tt>$HOME/.local/lib</tt> and <tt>$HOME/.local/bin</tt>.
 
 We start by creating the directory :
 <pre>
-bpp_dir=$HOME/local/bpp/dev/
-mkdir -p $bpp_dir/sources
+PROJECTDIR=$HOME/devel/bpp/
+mkdir -p $PROJECTDIR/
 </pre>
 
 === Getting the source files ===
@@ -47,14 +47,15 @@ This is done with <tt>git</tt>. Git repository is available from [https://github
 You need to download only the components of the library that you want to use. The <tt>bpp-core</tt> and <tt>bpp-seq</tt> components are required by all others, which are otherwise independent. (Example is given for <tt>bpp-popgen</tt> and <tt>bpp-phyl</tt>.)
 
 <pre>
-cd $bpp_dir/sources
+cd $PROJECTDIR
 git clone https://github.com/BioPP/bpp-core
 git clone https://github.com/BioPP/bpp-seq
 git clone https://github.com/BioPP/bpp-popgen
 git clone https://github.com/BioPP/bpp-phyl
+git clone https://github.com/BioPP/bppsuite
 </pre>
 
-At this point the <tt>sources</tt> directory should contain three subdirectories.
+At this point the <tt>bpp</tt> directory should contain five subdirectories.
 
 === Compiling and installing ===
 
@@ -63,7 +64,7 @@ All desired components must be compiled and installed successively, starting wit
 cd bpp-core
 mkdir build
 cd build
-cmake -DCMAKE_INSTALL_PREFIX=$bpp_dir .. # prepare compilation
+cmake -DCMAKE_INSTALL_PREFIX=$HOME/.local .. # prepare compilation
 make # compile
 make install # move files to the installation directory
 </pre>
@@ -90,6 +91,7 @@ To update the libraries the basic procedure is :
 <pre>
 cd bpp-core
 git pull # retrieve changes
+cd build
 cmake ./ # update files list
 make
 make install
@@ -100,7 +102,7 @@ Alternatively, the following script can be used :
 <pre>
 #!/bin/bash
 
-cd $HOME/local/bpp/dev/sources
+cd $PROJECTDIR
 for d in bpp-core bpp-seq bpp-phyl bpp-popgen bpp-raa bpp-qt; do
   if [[ ! -e $d ]]; then
     echo -e "Skip $d (does not exist).\n"
