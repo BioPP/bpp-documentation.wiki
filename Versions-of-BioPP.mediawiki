@@ -1,0 +1,105 @@
+This page keeps track of all Bio++ versions. For installation, see [[Installation]].
+
+== Development version ==
+
+The development version can be fetched with git from [https://github.com/BioPP].
+
+== Bio++ 2.4 ==
+
+Bio++ 2.4 is the latest version, released in April 2018. source code is available from github [https://github.com/BioPP].
+
+It is composed of :
+* bpp-core 2.4.0
+* bpp-seq 2.4.0
+* bpp-phyl 2.4.0
+* bpp-popgen 2.4.0
+* bpp-raa 2.4.0
+* bpp-qt 2.4.0
+* bpp-seq-omics 2.4.0
+* bpp-phyl-omics 2.4.0
+* bppsuite 2.4.0 (Note: bppsuite version number is now indexed on the one of the libraries)
+* bppphyview 0.6.0
+
+== Bio++ 2.3 ==
+
+Bio++ 2.3 was released in May 2017. Source code is now available from github [https://github.com/BioPP].
+
+It is composed of :
+* bpp-core 2.3.0
+* bpp-seq 2.3.0
+* bpp-phyl 2.3.0
+* bpp-popgen 2.3.0
+* bpp-raa 2.3.0
+* bpp-qt 2.3.0
+* bpp-seq-omics 2.3.0
+* bpp-phyl-omics 2.3.0
+* bppsuite 2.3.0 (Note: bppsuite version number is now indexed on the one of the libraries)
+* bppphyview 0.5.0
+
+== Bio++ 2.2 ==
+
+Bio++ 2.2 was released in October 2014.
+
+It is composed of :
+* bpp-core 2.2.0
+* bpp-seq 2.2.0
+* bpp-phyl 2.2.0
+* bpp-popgen 2.2.0
+* bpp-raa 2.2.0
+* bpp-qt 2.2.0
+* bpp-seq-omics 2.2.0
+* bpp-phyl-omics 2.2.0
+* bppsuite 2.2.0 (Note: bppsuite version number is now indexed on the one of the libraries)
+* bppphyview 0.4.0
+
+== Bio++ 2.1 ==
+
+Bio++ 2.1 was released in March 2013.
+
+It is composed of :
+* bpp-core 2.1.0
+* bpp-seq 2.1.0
+* bpp-phyl 2.1.0
+* bpp-popgen 2.1.0
+* bpp-raa 2.1.0
+* bpp-qt 2.1.0
+* bpp-seq-omics 2.1.0
+* bpp-phyl-omics 2.1.0
+* bppsuite 0.8.0
+* bppphyview 0.3.0
+
+== Bio++ 2.0 ==
+
+Bio++ 2.0 was released in February 2011.
+
+It is composed of :
+* bpp-core 2.0.3
+* bpp-seq 2.0.3
+* bpp-phyl 2.0.3
+* bpp-popgen 2.0.3
+* bpp-raa 2.0.3
+* bpp-qt 2.0.2
+
+== Bio++ 1.9 ==
+
+Bio++ 1.9 was released in April 2010.
+
+It is composed of :
+* bpp-utils 1.5.0
+* bpp-numcalc 1.8.0
+* bpp-seq 1.7.0
+* bpp-phyl 1.9.0
+* bpp-popgen 1.5.0
+
+== Bio++ 1.8 ==
+
+Bio++ 1.8 was released in June 2008.
+
+It is composed of :
+* bpp-utils 1.4.0
+* bpp-numcalc 1.7.0
+* bpp-seq 1.6.0
+* bpp-phyl 1.8.0
+* bpp-popgen 1.4.0
+
+Remark: Bio++ 1.8 uses Autotools, in contrast with later versions which use CMake.
