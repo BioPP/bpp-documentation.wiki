@@ -1,8 +1,8 @@
-== Problem ==
+# Problem
 
 You want to compute the GC content at the third codon position of several protein-coding sequences already aligned. You also want to evaluate the GC-content variability of each sequence.
 
-== Solution ==
+# Solution
 
 This is a simple problem that will help you to explore the VectorSiteContainer class of the bpp-seq library.
 You can assess the variance of the GC-content using a bootstrap analysis. You have to bootstrap the whole matrix at once and store the GC content of each sequence in a matrix.
@@ -10,8 +10,7 @@ Finally, you can print a summary of your analysis, for example, the mean and sta
 
 This code works with bio++ version 2.1.0.
 
-<source lang="cpp">
-
+```C++
 #include <Bpp/Seq/Alphabet.all>
 #include <Bpp/Seq/Container.all>
 #include <Bpp/Seq/Sequence.h>
@@ -97,5 +96,4 @@ delete vs3pos;
  
 return 0;
 }
-
-</source>
+```
