@@ -1,0 +1,919 @@
+Here is a list of methods available in the Bio++ libraries, with appropriate class/function names, links and references!
+
+== Sequence analysis ==
+
+=== Data structures ===
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! References / Links / Notes
+|-
+| Simple sequence data structure
+| style=white-space:nowrap | <code>BasicSequence</code>
+| style=white-space:nowrap | bpp-seq
+|
+|-
+| Sequence with annotations
+| <code>SequenceWithAnnotation</code>
+| bpp-seq
+|
+|-
+| Sequence with quality scores
+| <code>SequenceWithQuality</code>
+| bpp-seq
+|
+|-
+| Simple container of sequences
+| <code>VectorSequenceContainer</code>
+| bpp-seq
+| Provides access and edit by id and by index
+|-
+| Alignment container, optimized for sequence access
+| <code>AlignedSequenceContainer</code>
+| bpp-seq
+| Sequence access is <math>O(1)</math>, site access is <math>O(n)</math>, where n is the number of sequences.
+|-
+| Alignment container, optimized for site access
+| <code>VectorSiteContainer</code>
+| bpp-seq
+| Sequence access is <math>O(l)</math>, site access is <math>O(1)</math>, where l is the number of sites.
+|-
+| Alignment container, optimized for memory usage
+| <code>CompressedVectorSiteContainer</code>
+| bpp-seq
+| Same efficiency as <code>VectorSiteContainer</code>, yet with reduced memory footprint. Sequence edition is not possible, and meta information such as original position  or any inherited attribute is lost.
+|-
+|}
+
+=== Methods on sequences /sites ===
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! Site or sequence?
+! References / Links / Notes
+|-
+| Sequence manipulations
+| <code>bpp::SequenceTools</code>
+| style=white-space:nowrap | bpp-seq
+| Sequences
+| Get a subsequence, concatenate sequences, etc.
+|-
+| <i>In sillico</i> molecular biology
+| <code>bpp::SequenceTools</code>
+| bpp-seq
+| Sequences
+| Complement, reverse, transcribe, reverse-transcribe, revert, etc.
+|-
+| Remove or replace stop codons
+| <code>bpp::SequenceTools</code>
+| bpp-seq
+| Sequences
+|
+|-
+| Remove or replace gaps and unresolved characters
+| <code>bpp::SequenceTools</code>, <code>bpp::SiteTools</code>, <code>bpp::SymbolListTools</code> 
+| bpp-seq
+| Both
+|
+|-
+| Get percent identity
+| <code>bpp::SequenceTools::getPercentIdentity</code>
+| bpp-seq
+| Sequences
+|
+|-
+| Count characters, compute GC content
+| <code>bpp::SequenceTools</code>, <code>bpp::SiteTools</code>, <code>bpp::SymbolListTools</code> 
+| bpp-seq
+| Both
+|
+|-
+| Tell if a site has gaps, unresolved characters, stop codon or is constant, has a singleton, etc.
+| <code>bpp::SiteTools</code>
+| bpp-seq
+| Sites
+|
+|-
+| Tell if a site is parsimony informative
+| <code>bpp::SiteTools::isParsimonyInformativeSite</code>
+| bpp-seq
+| Sites
+|
+|-
+| Compute heterozygosity
+| <code>bpp::SiteTools::heterozygosity</code>
+| bpp-seq
+| Sites
+|
+|-
+| Compute Shannon entropy and factorial variability
+| <code>bpp::SiteTools::variabilityShannon</code>, <code>bpp::SiteTools::variabilityShannon</code>
+| bpp-seq
+| Sites
+|
+|-
+| Compute joint entropy and mutual information
+| <code>bpp::SiteTools::jointEntropy</code>, <code>bpp::SiteTools::mutualInformation</code>
+| bpp-seq
+| Sites
+| Takes two sites as input
+|}
+
+=== Methods on containers ===
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! Sequences aligned?
+! References / Links / Notes
+|-
+| Append containers
+| <code>bpp::SequenceContainerTools::append</code>,
+| style=white-space:nowrap | bpp-seq
+| no
+|
+|-
+| Merge containers
+| <code>bpp::SequenceContainerTools::merge</code>
+| bpp-seq
+| no
+|
+|- 
+| Convert container type / alphabet, extract specific positions / sequences
+| <code>bpp::SequenceContainerTools</code>
+| bpp-seq
+| no
+| Several methods available, check the API documentation for details
+|-
+| Compute frequencies, GC content, etc.
+| <code>bpp::SequenceContainerTools::getCounts</code>
+| bpp-seq
+| no
+| Several methods available, check API documentation of the class.
+|-
+| Filter sites according to gap and unresolved character content
+| <code>bpp::SiteContainerTools</code>
+| bpp-seq
+| yes
+| Several methods available, check API documentation of the class.
+|-
+| Get consensus sequence
+| <code>bpp::SiteContainerTools::getConsensus</code>
+| bpp-seq
+| yes
+|
+|-
+| Sample or bootstrap sites
+| <code>bpp::SiteContainerTools::sampleSites</code>, <code>bpp::SiteContainerTools::bootstrapSites</code>
+| bpp-seq
+| yes
+|
+|-
+| Compute similarity matrix
+| <code>SiteContainerTools::computeSimilarityMatrix</code>
+| bpp-seq
+| yes
+|
+|-
+| Compare alignments
+| <code>bpp::SiteContainerTools::getColumnScores</code> and <code>bpp::SiteContainerTools::getSumOfPairsScores</code>
+| bpp-seq
+| yes
+| These scores are used in the Heads-or-Tails or Guidance methods to assess alignment reliability.
+|}
+
+=== File formats ===
+
+Supported formats are here listed with there corresponding parser classes. It is further mentioned whether the format is implemented for reading and/or writing. The streaming option indicates that the parser also implements an iterator function, so that it is possible to loop over all sequences without storing them in memory.
+
+{| class="wikitable"
+|-
+! Format
+! Class
+! Library
+! Reading
+! Writing
+! Streaming
+! References / Links / Notes
+|-
+| Fasta
+| <code>Fasta</code>
+| style=white-space:nowrap | bpp-seq
+| yes
+| yes
+| yes
+|
+|-
+| Mase
+| <code>Mase</code>
+| bpp-seq
+| yes
+| yes
+| no
+|
+|-
+| Clustal
+| <code>Clustal</code>
+| bpp-seq
+| yes
+| yes
+| no
+|
+|-
+| Phylip sequential
+| <code>Phylip</code>
+| bpp-seq
+| yes
+| yes
+| no
+|
+|-
+| Phylip interleaved
+| <code>Phylip</code>
+| bpp-seq
+| yes
+| yes
+| no
+|
+|-
+| Phylip sequential, extended (for PAML and PhyML)
+| <code>Phylip</code>
+| bpp-seq
+| yes
+| yes
+| no
+|
+|-
+| Phylip interleaved, extended (for PAML and PhyML)
+| <code>Phylip</code>
+| bpp-seq
+| yes
+| yes
+| no
+|
+|-
+| Nexus
+| <code>NexusIOSequence</code>
+| bpp-seq
+| yes
+| no
+| no
+|
+|-
+| GenBank
+| <code>GenBank</code>
+| bpp-seq
+| yes
+| no
+| no
+| Only raw sequences are imported, annotations are ignored.
+|-
+| DCSE
+| <code>DCSE</code>
+| bpp-seq
+| yes
+| no
+| no
+| Format used by the Dedicated Comparative Sequence Editor, which could encode RNA secondary structure. Does not seem to be maintained anymore?
+|-
+| Stockholm
+| <code>Stockholm</code>
+| bpp-seq
+| no
+| yes
+| no
+| Contains structure information, although the current parser does not support this. This is the format used notably by PFam and RFam.
+|-
+| FastQ
+| <code>Fastq</code>
+| bpp-seq-omics
+| yes
+| yes
+| yes
+| Quality scores are also imported. The parser returns <code>SequenceWithQuality</code> objects.
+|-
+| Multiple Alignment Format (MAF)
+| <code>MafParser / OutputMafIterator</code>
+| bpp-seq-omics
+| yes
+| yes
+| yes
+| Streaming is performed on alignment blocks. Meta information, including quality scores are supported. Uses specific classes for alignment blocks and sequences.
+|}
+
+== Phylogenetics == 
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! Reference
+! Links
+|-
+| Neighbor Joining
+| <code>NeighborJoining</code>
+| bpp-phyl
+| [http://www.ncbi.nlm.nih.gov/pubmed/3104615 Saitou and Nei (1986)]
+|
+|-
+| BioNJ
+| <code>BioNJ</code>
+| bpp-phyl
+| [http://www.ncbi.nlm.nih.gov/pubmed/9254330 Gascuel (1997)]
+|
+|-
+|}
+
+== Substitution models ==
+
+These models can be used for pairwise distance estimation, likelihood estimation, sequence simulation, ancestral sequence reconstruction, etc.
+
+
+
+=== Substitution models for nucleotides ===
+
+{| class="wikitable"
+|-
+! Model
+! Class(es) / Function(s)
+! Library
+! Comment
+! Reference
+! Links
+|-
+| Jukes-Cantor model for nucleotides
+| style=white-space:nowrap | <code>JC69</code>
+| style=white-space:nowrap | bpp-phyl
+| 
+| Jukes & Cantor (1969), Evolution of proteins molecules, 121-123 in Mammalian protein metabolism
+|
+|-
+| Kimura 1980
+| <code>K80</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/6928979 Kimura (1980)]
+|
+|-
+| Felsenstein 1984
+| <code>F84</code>
+| bpp-phyl
+| 
+| Felsenstein (1984), Phylip version 2.6
+|
+|-
+| Hasegawa, Kishino & Yano 1985
+| <code>HKY85</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/3934395 Hasegawa et al. (1985)]
+|
+|-
+| Tamura 92
+| <code>T92</code>
+| bpp-phyl
+| for strong transition-transversion and G+C content biases
+| [http://www.ncbi.nlm.nih.gov/pubmed/1630306 Tamura (1992)]
+|
+|-
+| Tamura & Nei 1993
+| <code>TN93</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/8336541 Tamura & Nei (1993)]
+|
+|-
+| General Time-Reversible substitution model
+| <code>GTR</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/8064867 Yang (1994)]
+|
+|-
+| Lobry 1995
+| <code>L95</code>
+| bpp-phyl
+| No-strand bias
+| [http://www.ncbi.nlm.nih.gov/pubmed/7723059 Lobry (1995)]
+|
+|-
+| Rhetsky & Nei 1995
+| <code>RN95</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/7877488 Rzhetsky and Nei (1995)]
+|
+|-
+| Strand symmetric reversible model
+| <code>SSR</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/17319744 Hobolth et al. (2007)]
+|
+|-
+|}
+
+=== Substitution models for proteins ===
+
+{| class="wikitable"
+|-
+! Model
+! Class(es) / Function(s)
+! Library
+! Comment
+! Reference
+! Links
+|-
+| Jukes-Cantor model for proteins
+| style=white-space:nowrap | <code>JC69</code>
+| style=white-space:nowrap | bpp-phyl
+| 
+| Jukes & Cantor (1969), Evolution of proteins molecules, 121-123 in Mammalian protein metabolism
+|
+|-
+| Dayhoff, Schwartz & Orcutt
+| <code>DSO78</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/15483331 Kosiol & Goldman (2005)]
+|
+|-
+| Jones, Taylor & Thornton 1992
+| <code>JTT92</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/1633570 Jones et al. (1992)]
+|
+|-
+| Whelan & Goldman 2001
+| <code>WAG01</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/11319253 Whelan & Goldman (2001)]
+|
+|-
+| CAT model
+| 
+| bpp-phyl
+| See LLG08 models
+| [http://www.ncbi.nlm.nih.gov/pubmed/15014145 Lartillot & Philippe (2004)]<br />[http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
+|
+|-
+| Le & Gascuel 2008
+| <code>LG08</code>
+| bpp-phyl
+| mixture substitution model for proteins
+| [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
+|
+|-
+| EX2 model
+| <code>LLG08_EX2</code>
+| bpp-phyl
+| mixture model: buried/exposed sites
+| [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
+|
+|-
+| EX3 model
+| <code>LLG08_EX3</code>
+| bpp-phyl
+| mixture model: buried/intermediate/highly exposed sites
+| [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
+|
+|-
+| EH0 model
+| <code>LLG08_EHO</code>
+| bpp-phyl
+| mixture model: helix/elongated/other sites
+| [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
+|
+|-
+| UL2 model
+| <code>LLG08_UL2</code>
+| bpp-phyl
+| mixture of 2 models built by unsupervised method
+| [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
+|
+|-
+| UL3 model
+| <code>LLG08_UL3</code>
+| bpp-phyl
+| mixture of 3 models, Q1, Q2, Q3 built by unsupervised method
+| [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
+|
+|-
+|}
+
+=== Substitution models for codon ===
+
+{| class="wikitable"
+|-
+! Model
+! Class(es) / Function(s)
+! Library
+! Comment
+! Reference
+! Links
+|-
+| Goldman & Yang 1994
+| style=white-space:nowrap | <code>GY94</code>
+| style=white-space:nowrap | bpp-phyl
+| uses biochemical distances between residues
+| [http://www.ncbi.nlm.nih.gov/pubmed/7968486 Goldman & Yang (1994)]
+|
+|-
+| Muse & Gaut 1994
+| <code>MG94</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/7968485 Muse & Gaut (1994)]
+|
+|-
+| Yang & Nielsen 1998
+| <code>YN98</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/9401352 Yang & Nielsen (1998)]
+|
+|-
+| M0 model
+| <code>YNGKP_M1</code>
+| bpp-phyl
+| homogenous YN98 class model
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+| M1 model
+| <code>YNGKP_M1</code>
+| bpp-phyl
+| mixture of YN98 class models
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+| M2 model
+| <code>YNGKP_M2</code>
+| bpp-phyl
+| mixture of YN98 class models
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+| M3 model
+| <code>YNGKP_M3</code>
+| bpp-phyl
+| mixture of YN98 class models
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+| M7 model
+| <code>YNGKP_M7</code>
+| bpp-phyl
+| mixture of YN98 class models
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+| M8 model
+| <code>YNGKP_M8</code>
+| bpp-phyl
+| mixture of YN98 class models
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+|}
+
+=== Covarion models ===
+
+{| class="wikitable"
+|-
+! Model
+! Class(es) / Function(s)
+! Library
+! Comment
+! Reference
+! Links
+|-
+| Tuffley & Steel 1998
+| style=white-space:nowrap | <code>TS98</code>
+| style=white-space:nowrap | bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/9401352 Tuffley & Steel (1998)]
+|
+|-
+| Galtier 2001
+| <code>G2001</code>
+| bpp-phyl
+| 
+| [http://www.ncbi.nlm.nih.gov/pubmed/11319270 Galtier (2001)]
+|
+|-
+|}
+
+=== Miscellaneous ===
+
+{| class="wikitable"
+|-
+! Model
+! Class(es) / Function(s)
+! Library
+! Comment
+! Reference
+! Links
+|-
+| YpR
+| <code>YpR</code>
+| bpp-phyl
+| Dinucleotides transition model
+| [http://www.ncbi.nlm.nih.gov/pubmed/18001806 Bérard et al. (2008)]
+|
+|-
+| style=white-space:nowrap | RN95∩L95
+| style=white-space:nowrap | <code>RN95s</code>
+| bpp-phyl
+| Intersection of models RN95 and L95
+| [http://www.ncbi.nlm.nih.gov/pubmed/7723059 Lobry (1995)]
+|
+|-
+| Rivas-Eddy
+| <code>RE08</code>
+| bpp-phyl
+| substitution model with gap characters
+| [http://www.ncbi.nlm.nih.gov/pubmed/18787703 Rivas & Eddy (2008)]
+|
+|-
+| Custom model
+| <code>UserProteinSubstitutionModel</code>
+| bpp-phyl
+| model customizable by user
+| 
+|
+|-
+| 2-states substitution model
+| <code>BinarySubstitutionModel</code>
+| bpp-phyl
+| 
+| 
+|
+|-
+|}
+
+== Population genetics ==
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! Reference
+! Links / Notes
+|-
+| Alignment container for sequences with reference to groups (populations) identifiers. 
+| <code>PolymorphismSequenceContainer</code>
+| style=white-space:nowrap | bpp-popgen
+| 
+|
+|-
+| Container for allelic data
+| <code>PolymorphismMultiGContainer</code>
+| bpp-popgen
+| 
+|
+|-
+| Expected heterozygosity or Gene diversity
+| <code>SequenceStatistics / heterozygosity</code>
+| bpp-popgen
+| style=white-space:nowrap | [http://www.sinauer.com/detail.php?id=9024 Weir (1996)]
+|
+|-
+| Genetic diversity estimator <math>\theta</math> of Watterson
+| <code>SequenceStatistics / watterson75</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/1145509 Watterson (1975)]
+| Also exist for synonymous and non-synonymous sites with functions : <code> watterson75Synonymous / watterson75NonSynonymous</code>
+|-
+| Mean nucleotide diversity estimator <math>\pi</math> of Tajima
+| <code>SequenceStatistics / tajima83</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov.gate1.inist.fr/pubmed/6628982 Tajima (1983)]
+| Also exist for synonymous and non-synonymous sites with functions : <code> piSynonymous / piNonSynonymous</code>
+|-
+| Diversity estimator H of Fay and Wu
+| <code>SequenceStatistics / FayWu2000</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/10880498 Fay and Wu (2000)]
+|
+|-
+| Haplotype number in the sample
+| <code>SequenceStatistics / DVK</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/9917213 Depaulis and Veuille (1998)]
+|
+|-
+| Haplotype diversity in the sample
+| <code>SequenceStatistics / DVH</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/9917213 Depaulis and Veuille (1998)]
+|
+|-
+| Scaled recombination parameter (C = 4Nr)
+| <code>SequenceStatistics / hudson87</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/3443297 Hudson (1987)]
+|
+|-
+| McDonald-Kreitman contingency table
+| <code>SequenceStatistics / MKtable</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/1904993 McDonald and Kreitman (1991)]
+|
+|-
+| Neutrality-index (NI)
+| <code>SequenceStatistics / neutralityIndex</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/8754210 Rand and Kann (1996)]
+|
+|-
+| Tajima's D
+| <code>SequenceStatistics / tajimaDSS and tajimaDTNM</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/2599369 Tajima (1989)]
+| <code> tajimaDSS </code> is the calculation using the number of polymorphic (segregating) sites and <code> tajimaDTNM </code> is the calculation using the total number of mutation.
+|-
+| Fu and Li (1993) statistics D, D*, F and F*
+| <code>SequenceStatistics / fuliD, fuliDstar, fuliF and fuliFstar</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/8454210 Fu and Li (1993)]
+| 
+|-
+| Fst from frequencies at polymorphic sites
+| <code>SequenceStatistics / FstHudson92</code>
+| bpp-popgen
+| [http://www.ncbi.nlm.nih.gov/pubmed/1427045 Hudson, Slatkin, Maddison (1992)]
+| Taken from eq. 3 of Hudson, Slatkin and Maddison (1992)
+|-
+| F statistics of Weir and Cockerham (including Fit, Fis and Fst)
+| <code>MultilocusGenotypeStatistics / getAllelesFstats</code>
+| bpp-popgen
+| [http://people.virginia.edu/~pdf8z/Site/Readings/Entries/2010/2/26_Weir_and_Cockerham_files/WEIR_1984_Evolution.pdf Weir and Cockerham (1984)]
+| 
+|-
+|}
+
+== Numerical methods ==
+
+=== Algebra ===
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! References / Links / Notes
+|-
+| Matrix storage and manipulation
+| <code>Matrix</code>, <code>RowMatrix</code>, <code>LinearMatrix</code>
+| bpp-core
+| <code>Matrix</code> is the interface (template class according to scalar type). Currently two implementation exist.
+|-
+| Matrix operations
+| <code>MatrixTools</code>
+| bpp-core
+| Include addition, multiplication, scaling, transposition, Hadamar product, Kronecker sum, power, exponentiation, inversion, Taylor series, etc.
+|-
+| Eigen values
+| <code>EigenValue</code>
+| bpp-core
+| Compute eigen values and vectors.
+|-
+| LU decomposition
+| <code>LUDecomposition</code>
+| bpp-core
+|
+|-
+|}
+
+=== Functions ===
+
+==== Numerical derivatives ====
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! References / Links / Notes
+|-
+| Two points method
+| <code>TwoPointsNumericalDerivative</code>
+| bpp-core
+| Only first order derivatives are supported.
+|-
+| Three points method
+| <code>ThreePointsNumericalDerivative</code>
+| bpp-core
+| First and second order derivatives, as well as cross derivatives are supported.
+|-
+| Five points method
+| <code>FivePointsNumericalDerivative</code>
+| bpp-core
+| First and second order derivatives are implemented, but no cross derivatives.
+|-
+|}
+
+==== Parameter transformation ====
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! References / Links / Notes
+|-
+| Transform parameters defined on a,b to parameters defined on -inf, +inf, were a or b can also be infinite
+| <code>bpp::ReparametrizationFunctionWrapper</code>
+| bpp-core
+|
+|-
+| Get first order derivatives of transformed function
+| <code>bpp::ReparametrizationDerivableFirstOrder</code>
+| bpp-core
+|
+|-
+| Get second order derivatives of transformed function
+| <code>bpp::ReparametrizationDerivableSecondOrder</code>
+| bpp-core
+|
+|-
+|}
+
+==== Minimization ====
+
+{| class="wikitable"
+|-
+! Method
+! Class(es) / Function(s)
+! Library
+! References / Links / Notes
+|-
+| Golden section
+| <code>bpp::GoldenSectionSearch</code>
+| style=white-space:nowrap | bpp-core
+|
+|-
+| Brent
+| <code>bpp::BrentOneDimension</code>
+| bpp-core
+|
+|-
+| Newton (1D)
+| <code>bpp::NewtonOneDimension</code>
+| bpp-core
+|
+|-
+| Downhill simplex
+| <code>bpp::DownhillSimplexMethod</code>
+| bpp-core
+|
+|-
+| Powell
+| <code>bpp::PowellMultiDimensions</code>
+| bpp-core
+|
+|-
+| Conjugate gradient
+| <code>bpp::ConjugateGradientMultidimensions</code>
+| bpp-core
+|
+|-
+| Broyden–Fletcher–Goldfarb–Shanno
+| <code>bpp::BfgsMultiDimensions</code>
+| bpp-core
+|
+|-
+| Brent on each dimension
+| <code>bpp::SimpleMultiDimensions</code>
+| bpp-core
+|
+|-
+| Newton on each dimension
+| <code>bpp::SimpleNewtonMultiDimensions</code>
+| bpp-core
+|
+|-
+| Combination of methods
+| <code>bpp::MetaOptimizer</code>
+| bpp-core
+| This special optimizer allow you to define which parameter should be optimized with which optimizer. The Meta-optimizer with the iterate over all optimizers untill global convergence.
+|-
+| PseudoNewton, dedicated to phylogenetic likelihood function.
+| <code>bpp::PseudoNewtonOptimizer</code>
+| bpp-phyl
+| This method implements the Newton-Raphson in multi-dimensions, yet ignoring the cross derivatives. The method implements backward moves in case of likelihood increase (Flesenstein-Churchill's correction, see [https://groups.google.com/d/msg/biopp-help-forum/QuSWbAjTdc0/aUUHzQFlB2gJ]).
+|-
+|}
