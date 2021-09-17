@@ -1,0 +1,141 @@
+[[https://github.com/BioPP/bpp-documentation/blob/main/images/Linecounts.png|thumb|alt="Code line counts"|Line counts]]
+
+== Version 2.4.0 ==
+
+{| class="wikitable"
+! Library !! C++ comment !! C comment !! Non empty !! Total comment !! Total code !! Percent comment !! Percent code
+|-
+|bpp-core	||10780	||2166	||45965	||12946	||33019	||28	||72
+|-
+|bpp-seq	||8084	||1967	||33971	||10051	||23920	||30	||70
+|-
+|bpp-phyl	||15305	||3974	||90878	||19279	||71599	||21	||79
+|-
+|bpp-popgen	||4138	||714	||16187	||4852	||11335	||30	||70
+|-
+|bpp-raa	||748	||3	||3273	||751	||2522	||23	||77
+|-
+|bpp-qt	        ||112	||101	||759	||213	||546	||28	||72
+|-
+|bpp-seq-omics	||1202	||759	||10228	||1961	||8267	||19	||81
+|-
+|bpp-phyl-omics	||174	||139	||1679	||313	||1366	||19	||81
+|-
+|}
+
+{|
+| Total number of code lines: || 152574
+|-
+| Total number of comment lines: || 50366
+|}
+
+== Version 2.3.0 ==
+
+{| class="wikitable"
+! Library !! C++ comment !! C comment !! Non empty !! Total comment !! Total code !! Percent comment !! Percent code
+|-
+| bpp-core       || 10935 || 2118 || 45882 || 13053 || 32829 || 28 || 72
+|- 
+| bpp-seq        || 7981 || 1983 || 33888 || 9964 || 23924 || 29 || 71
+|-
+| bpp-phyl       || 14744 || 3910 || 88621 || 18654 || 69967 || 21 || 79
+|-
+| bpp-popgen     || 4138 || 714 || 16265 || 4852 || 11413 || 30 || 70
+|-
+| bpp-raa        || 748 || 3 || 3273 || 751 || 2522 || 23 || 77
+|-
+| bpp-qt         || 112 || 101 || 760 || 213 || 547 || 28 || 72
+|-
+| bpp-seq-omics	 || 1156 || 718 || 9785 || 1874 || 7911 || 19 || 81
+|-
+| bpp-phyl-omics || 174 || 139 || 1679 || 313 || 1366 || 19 || 81
+|-
+|}
+
+{|
+| Total number of code lines: || 163963
+|-
+| Total number of comment lines: || 45321
+|}
+
+
+== Version 2.2.0 ==
+
+{| class="wikitable"
+! Library !! C++ comment !! C comment !! Non empty !! Total comment !! Total code !! Percent comment !! Percent code
+|-
+| bpp-core       || 8606 || 1894 || 38717 || 10500 || 28217 || 27 || 73
+|- 
+| bpp-seq        || 7880 || 1949 || 33992 || 9829 || 24163 || 29 || 71
+|-
+| bpp-phyl       || 13791 || 3680 || 85893 || 17471 || 68422 || 20 || 80
+|-
+| bpp-popgen     || 4044 || 710 || 16070 || 4754 || 11316 || 30 || 70
+|-
+| bpp-raa        || 832	|| 2 || 8401 || 834 || 7567 || 10 || 90
+|-
+| bpp-qt         || 112 || 100 || 16931 || 212 || 16719 || 1 || 99
+|-
+| bpp-seq-omics	 || 889 || 587 || 8059 || 1476 || 6583 || 18 || 82
+|-
+| bpp-phyl-omics || 135 || 110 || 1221 || 245 || 976 || 20 || 80
+|-
+|}
+
+{|
+| Total number of code lines: || 163963
+|-
+| Total number of comment lines: || 45321
+|}
+
+== Version 2.1.0 ==
+
+{| class="wikitable"
+! Library !! C++ comment !! C comment !! Non empty !! Total comment !! Total code !! Percent comment !! Percent code
+|-
+| bpp-core       || 8207 || 1813 || 36168 || 10020 || 26148 || 28 || 72
+|-
+| bpp-seq        || 7715 || 1966 || 33241 || 9681 || 23560 || 29 || 71
+|-
+| bpp-phyl       || 13299 || 3488 || 80024 || 16787 || 63237 || 21 || 79
+|-
+| bpp-popgen     || 4042 || 709 || 16085 || 4751 || 11334 || 30 || 70
+|-
+| bpp-raa        || 817 || 1 ||	8275 || 818 || 7457 || 10 || 90
+|-
+| bpp-qt         || 114 || 100 || 17156 || 214 || 16942 || 1 || 99
+|-
+| bpp-seq-omics	 || 813 || 564 || 7369 || 1377 || 5992 || 19 || 81
+|-
+| bpp-phyl-omics || 95 || 86 || 946 || 181 || 765 || 19 || 81
+|}
+
+{|
+| Total number of code lines: || 155435
+|-
+| Total number of comment lines: || 43829
+|}
+
+== Version 2.0.3 ==
+
+{| class="wikitable"
+! Library !! C++ comment !! C comment !! Non empty !! Total comment !! Total code !! Percent comment !! Percent code
+|-
+| bpp-core   || 8058 || 1803 || 35023 || 9861 || 25162 || 28 || 72
+|-
+| bpp-seq    || 7811 || 2038 || 34458 || 9849 || 24609 || 29 || 71
+|-
+| bpp-phyl   || 12504 || 3162 || 68787 || 15666 || 53121 || 23 || 77
+|-
+| bpp-popgen || 4100 || 662 || 14829 || 4762 || 10067 || 32 || 68
+|-
+| bpp-raa    || 820 || 1 || 6756 || 821 || 5935 || 12 || 88
+|-
+| bpp-qt     || 119 || 100 || 16851 || 219 || 16632 || 1 || 99
+|}
+
+{|
+| Total number of code lines:|| 135526
+|-
+| Total number of comment lines: || 41178
+|}
