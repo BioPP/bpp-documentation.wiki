@@ -1,0 +1,178 @@
+What does it take for Bio++ to enter the official repositories of [http://debian.org/ Debian GNU/Linux] ? Julien Dutheil and Loïc Dachary worked together to polish the packages and contribute them to Debian. This page is a summary of the topics that were discussed, by mail and on IRC.As of june 18th, 2011, Bio++ is in Debian GNU/Linux
+
+* [http://qa.debian.org/developer.php?packages=bppphyview bppphyview]
+* [http://qa.debian.org/developer.php?packages=bppsuite bppsuite]
+* [http://qa.debian.org/developer.php?packages=libbpp-core libbpp-core]
+* [http://qa.debian.org/developer.php?packages=libbpp-seq libbpp-seq]
+* [http://qa.debian.org/developer.php?packages=libbpp-popgen libbpp-popgen]
+* [http://qa.debian.org/developer.php?packages=libbpp-phyl libbpp-phyl]
+* [http://qa.debian.org/developer.php?packages=libbpp-qt libbpp-qt]
+* [http://qa.debian.org/developer.php?packages=libbpp-raa libbpp-raa]
+
+
+=Request For Packaging=
+The first step is to ask for a Debian Developer to package the software. This is called a RFP as in Request For Packaging and it is done by [http://www.debian.org/devel/wnpp/ filling a bug report] against the ''wnpp'' pseudo package. Since Debian packages for Bio++ [http://biopp.univ-montp2.fr/Repositories/deb/stable/source/ are already provided] the task of the Debian Developer is facilitated. 
+Even when Debian packages are already available, the odds of seducing a Debian Developer into taking responsibility for the package are small. The quality standards for a package entering Debian are higher than what is implemented by the amateur packager. However, meeting these standards is not a difficult task when using the proper tools.
+
+[http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=616373 Bio++ RFP]
+
+Bio++ is made of height packages. In theory it would be necessary to create one RFP per package. When a package is uploaded and shows in the [http://ftp-master.debian.org/new.html new packages queue], a human being will review its content and read the corresponding RFP. As long as all packages are uploaded at the same time, it is likely that the same person will attend all of them at once and won't object to the single RFP.
+
+The link between a package and the corresponding RFP is done by the following line in ''debian/changelog''
+<pre>
+* RFP: Bio++ -- The Bio++ bioinformatics libraries. (Closes: #616373).
+</pre>
+== native or non-native ==
+As mentioned in [http://wiki.debian.org/DebianMentorsFaq#What_is_the_difference_between_a_native_Debian_package_and_a_non-native_package.3F the FAQ] '''You should only use a native Debian package when it is clear that the package would only ever be of use in Debian.'''. The first packages uploaded were incorrectly versioned as native packages and will need to be re-submitted with a -1 appended to the version number.
+
+=Resolving packages dependencies=
+Using [http://en.wikipedia.org/wiki/Pbuilder#Isolated_build_environments pbuilder] ensures that the package can be built on a virgin Debian GNU/Linux installation.
+When trying a build on a machine used for other purposes, it is common to forget that it can't be built unless a specific library is already installed.
+<pre>
+	apt-get install pbuilder
+	pbuilder --create
+</pre>
+Will create a virgin GNU/Linux and archive it in a tar.gz (in /var/cache/pbuilder). It can then be used to build the package (for instance libbpp-core) as follows:
+<pre>
+	pbuilder --build libbpp-core_2.0.1.dsc
+</pre>
+will copy the package in a chroot extracted from the archive created by pbuilder and try to build it. When finished the result can be found in /var/cache/pbuilder/result.
+=Packages interdependencies=
+What should be done for libbpp-seq to build ? It relies on libpp-core which is not standard in Debian and should retrieve it from a previous build. Assuming a web server is installed locally, a Debian repository can be built as follows:
+<pre>
+	ln -s /var/cache/pbuilder/result /var/www/result
+</pre>
+and a reference to this repository can be added to the pbuilder chroot as follows:
+<pre>
+	pbuilder --login  --save-after-login
+	echo deb http://localhost/result/ ./  >> /etc/apt/sources.list
+	Control-D
+</pre>
+From now on, building a package will lookup this repository in addition to the standard ones. Whenever a new package is added to this repository, as a result of a successfull call to pbuilder, the pbuilder chroot must be updated as follows:
+<pre>
+	( cd /var/www/result ; dpkg-scanpackages . /dev/null | gzip > Packages.gz ; dpkg-scansources . /dev/null | gzip > Sources.gz )
+	pbuilder --update
+</pre>
+Julien Dutheil used this technique to ensure that the Build-Depends of each package was accurate.
+=Code Repositories=
+* bppsuite is in a [https://gna.org/svn/?group=bppsuite SVN repository]. It can be wrapped in a local GIT respository:
+<pre>
+cd /var/cache/packaging-farm
+mkdir bppsuite.git
+( 
+ cd bppsuite.git
+ git svn init http://svn.gna.org/svn/bppsuite/trunk
+ git svn fetch -r202
+ git svn rebase
+)
+cd VCS
+git clone ../bppsuite.git
+</pre>
+* the rest of the packages are in individual [http://biopp.univ-montp2.fr/git/ GIT repositories]
+
+=Packaging farm=
+In order to review the packages, Loic Dachary created a [http://biopp.dachary.org/ dedicated virtual machine] and installed [http://packaging-farm.dachary.org/ packaging-farm] on it. It essentially does the same as the above with less manual tweaking but the learning curve is steeper. 
+A [http://hg.packaging-farm.dachary.org/file/23c70f91de10/home/www/packaging-farm/packaging-farm/submit/submit-biopp.sh submission script] dedicated to biopp comes with the packaging-farm and knows how to build a source distribution from the [http://biopp.univ-montp2.fr/git git repositories].
+Building the packages is done with:
+<pre>
+packaging-farm --cd bpp update
+packaging-farm bpp
+</pre>
+The '''update''' target contains the following (note the synchronization with the SVN repository)
+<pre>
+update:
+ cd /var/cache/packaging-farm/bppsuite.git ; git svn rebase
+ export PACKAGE= ; for i in ${CHILD_PACKAGES} ; do packaging-farm SOURCE=$$i submit ; done
+</pre>
+The generated packages are aggretated in a repository that can be used on a Debian GNU/Linux [http://www.debian.org/releases/sid/ unstable] by adding to /etc/apt/sources.list
+<pre>
+	deb http://biopp.dachary.org/packaging-farm/bpp/gnulinux/debian unstable main
+	deb-src http://biopp.dachary.org/packaging-farm/bpp/gnulinux/debian unstable main
+</pre>
+Which allows to install bppsuite with a single ''apt-get install bppsuite''
+<pre>
+	apt-get install bppsuite
+	Reading package lists... Done                         
+	Building dependency tree                              
+	Reading state information... Done                     
+	The following extra packages will be installed:                                                                                                                      
+	  libbpp-core libbpp-core-dev libbpp-phyl libbpp-phyl-dev libbpp-seq libbpp-seq-dev                                                                                  
+	The following NEW packages will be installed:
+	  bppsuite libbpp-core libbpp-core-dev
+	  libbpp-phyl libbpp-phyl-dev libbpp-seq libbpp-seq-dev
+	7 newly installed, 0 to remove
+	Need to get 10.5MB of archives.
+	After this operation, 43.6MB of additional disk space will be used.
+	Do you want to continue [Y/n]? y
+	Get:1 http://biopp.dachary.org unstable/main libbpp-core 2.0.1 [589kB]
+	Get:2 http://biopp.dachary.org unstable/main libbpp-core-dev 2.0.1 [1,310kB]
+	Get:3 http://biopp.dachary.org unstable/main libbpp-seq-dev 2.0.0-1 [1,227kB]
+	Get:4 http://biopp.dachary.org unstable/main libbpp-seq 2.0.0-1 [540kB]
+	Get:5 http://biopp.dachary.org unstable/main libbpp-phyl-dev 2.0.1 [4,660kB]
+	Get:6 http://biopp.dachary.org unstable/main libbpp-phyl 2.0.1 [1,779kB]
+	Get:7 http://biopp.dachary.org unstable/main bppsuite 0.6.0-2 [410kB]
+	Fetched 10.5MB in 18s (575kB/s)
+	Selecting previously deselected package libbpp-core.
+	(Reading database ... 330640 files and directories currently installed.)
+	Unpacking libbpp-core (from .../libbpp-core_2.0.1_amd64.deb) ...
+	Selecting previously deselected package libbpp-core-dev.
+	Unpacking libbpp-core-dev (from .../libbpp-core-dev_2.0.1_amd64.deb) ...
+	Preparing to replace libbpp-seq-dev 1.7.1 (using .../libbpp-seq-dev_2.0.0-1_amd64.deb) ...
+	Unpacking replacement libbpp-seq-dev ...
+	Preparing to replace libbpp-seq 1.7.1 (using .../libbpp-seq_2.0.0-1_amd64.deb) ...
+	Unpacking replacement libbpp-seq ...
+	Preparing to replace libbpp-phyl-dev 1.9.1 (using .../libbpp-phyl-dev_2.0.1_amd64.deb) ...
+	Unpacking replacement libbpp-phyl-dev ...
+	Preparing to replace libbpp-phyl 1.9.1 (using .../libbpp-phyl_2.0.1_amd64.deb) ...
+	Unpacking replacement libbpp-phyl ...
+	Selecting previously deselected package bppsuite.
+	Unpacking bppsuite (from .../bppsuite_0.6.0-2_amd64.deb) ...
+	Processing triggers for install-info ...
+	install-info: warning: no info dir entry in `/usr/share/info/ispell.info.gz'
+	install-info: warning: no info dir entry in `/usr/share/info/bppsuite.info.gz'
+	Setting up libbpp-core (2.0.1) ...
+	Setting up libbpp-core-dev (2.0.1) ...
+	Setting up libbpp-seq (2.0.0-1) ...
+	Setting up libbpp-seq-dev (2.0.0-1) ...
+	Setting up libbpp-phyl (2.0.1) ...
+	Setting up libbpp-phyl-dev (2.0.1) ...
+	Setting up bppsuite (0.6.0-2) ...
+</pre>
+
+=unstable and testing=
+When a new package enters Debian, it is uploaded in the [http://www.debian.org/releases/sid/ unstable] repository. The software it contains is expected to work but the package itself may be partially broken. It is supposed to be fixed as soon as possible. When and if a package builds successfully and no bug is filled against it during a few days, it is automatically migrated to [http://www.debian.org/releases/testing/ testing]. For instance [http://qa.debian.org/developer.php?packages=openscenegraph openscenegraph] shows that the ''Testing'' column is 2.8.3-6 meaning it migrated from the ''Unstable'' column. When a stable version of Debian is published, which takes more than a year, it is made from the content of ''Testing''.
+=Versioning libraries=
+A library binary package must contain a version number that indicates the revision of the [http://en.wikipedia.org/wiki/Application_binary_interface ABI]. The general idea is that any package that depends on it must keep running as long as the ABI is stable. For instance, package [http://packages.debian.org/squeeze/simgear1.9.1 simgear] depends on [http://packages.debian.org/squeeze/libopenscenegraph65 libopenscenegraph65]. When [http://packages.debian.org/experimental/openscenegraph openscenegraph] which depends on [http://packages.debian.org/experimental/libopenscenegraph71 libopenscenegraph71] is installed, both simgear and openscenegraph can run although they depend on different versions of the ABI. If the libraries had the same name, they could not co-exist.
+
+When a package is in a state of flux, with frequent minor versions being uploaded to ''unstable'', this convention may be relaxed. Users of the ''unstable'' repository have a higher tolerance to this kind of policy violation. It is also useful to avoid the proliferation of libraries.
+
+Since Bio++ use CMake, the library version will be created from stanzas such as
+<pre>
+SET(BPPQT_VERSION_CURRENT "1")
+SET(BPPQT_VERSION_REVISION "0")
+SET(BPPQT_VERSION_AGE "0")
+</pre>
+which will lead to the file name
+<pre>
+/usr/lib/libbpp-qt.so.1.0.0
+</pre>
+The Debian GNU/Linux policy imposes that the package name containing a shared library is related to the shared library version according to the following:
+<pre>
+objdump -p /usr/lib/libbpp-core.so.2.0.0 | sed -n -e's/^[[:space:]]*SONAME[[:space:]]*//p' | sed -e's/\([0-9]\)\.so\./\1-/; s/\.so\.//'
+</pre>
+which suggests the following package name:
+<pre>
+libbpp-core2
+</pre>
+When ''${shlibs:Depends}'' is added to the Depends: line of a library, the dpkg-shlibdepends will automatically figure out the libraries packages that need to be added to the Depends line. For instance in libbpp-seq it will create the following debian/libbpp-seq9.substvars file:
+<pre>
+shlibs:Depends=libbpp-core2, libc6 (>= 2.1.3), libgcc1 (>= 1:4.1.1), libstdc++6 (>= 4.5)
+</pre>
+Note that there is no version constraint on libbpp-core2. Such a constraint could be useful if a version of libbpp-core2 has a known bug and libbpp-seq requires a higher version. In this case the ''#MINVERS#'' tag can be used as [http://wiki.debian.org/Projects/ImprovedDpkgShlibdeps explained in ImprovedDpkgShlibdeps]
+
+=Legal=
+All Bio++ software is released under [http://lists.debian.org/debian-legal/2008/01/msg00168.html CeCILL version 2]. Although it is [http://www.mail-archive.com/debian-legal@lists.debian.org/msg40591.html not among the list of licenses supported by Debian GNU/Linux] is has been discussed for a [http://lists.debian.org/debian-legal/2008/01/msg00168.html long time] and over a dozen packages have already been accepted. Since CeCILL v2 can be [http://cecill.info/licences/Licence_CeCILL_V2-en.html replaced transparently by the GNU GPL] according to the section ''5.3.4 COMPATIBILITY WITH THE GNU GPL'', there is little doubt that it will be refused.
+The ''debian/copyright'' files for each Bio++ packages have been updated to list the licenses and of all third party authors.
+=Further work=
+* Close the RFP
+* Watch the NEW queue
