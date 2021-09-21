@@ -2,7 +2,7 @@ Welcome to the bpp-documentation wiki!
 
 # Presentation of Bio++
 
-[Presentation](The-Bio---Project.mediawiki)
+[Presentation](The-Bio---Project)
 
 # Installation
 [Installation](Installation.mediawiki)
