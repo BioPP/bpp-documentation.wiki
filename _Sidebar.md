@@ -1,6 +1,7 @@
 
-
 # Compilations
+[Using CMake](CMake-compilation.mediawiki)
+
 [Simple Compilation](Compilation-of-a-simple-BioPP-program.md)
 
 [Compilation on Windows](Compilation-on-Windows.mediawiki)
@@ -9,3 +10,8 @@
 [GC3](Compute-GC-content-at-third-codon-positions.md)
 
 [Shared polymorphism](Compute-shared-polymorphism.mediawiki)
+
+# Utilities
+[BppSuite](BppSuite.mediawiki)
+
+
