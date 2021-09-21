@@ -4,8 +4,7 @@ Welcome to the bpp-documentation wiki!
 
 [Presentation](The-Bio---Project)
 
-# Installation
-[Installation](Installation)
+# [Installation](Installation)
 
 [Debian](Packaging-for-DEBIAN)
 
