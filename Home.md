@@ -5,54 +5,54 @@ Welcome to the bpp-documentation wiki!
 [Presentation](The-Bio---Project)
 
 # Installation
-[Installation](Installation.mediawiki)
+[Installation](Installation)
 
-[Debian](Packaging-for-DEBIAN.mediawiki)
+[Debian](Packaging-for-DEBIAN)
 
-[With Git](Using-Git.md)
+[With Git](Using-Git)
 
-[Using CMake](CMake-compilation.mediawiki)
+[Using CMake](CMake-compilation)
 
-[Simple Compilation](Compilation-of-a-simple-BioPP-program.md)
+[Simple Compilation](Compilation-of-a-simple-BioPP-program)
 
-[Compilation on Windows](Compilation-on-Windows.mediawiki)
+[Compilation on Windows](Compilation-on-Windows)
 
 # Examples of computation 
-[GC3](Compute-GC-content-at-third-codon-positions.md)
+[GC3](Compute-GC-content-at-third-codon-positions)
 
-[Shared polymorphism](Compute-shared-polymorphism.mediawiki)
+[Shared polymorphism](Compute-shared-polymorphism)
 
 [MAF parser](Parse-MAF-files.md)
 
-[Ancestral reconstrution](Reconstructing-ancestral-sequences.md)
+[Ancestral reconstrution](Reconstructing-ancestral-sequences)
 
-[Parametrizable](Implementing-a-Parametrizable-interface.mediawiki)
+[Parametrizable](Implementing-a-Parametrizable-interface)
 
 # Bio++ contents
-[Methods & Models](List-of-methods-and-models.mediawiki)
+[Methods & Models](List-of-methods-and-models)
 
-[Sequences](Sequences.md)
+[Sequences](Sequences)
 
-[Likelihoods](Tree-likelihood.md)
+[Likelihoods](Tree-likelihood)
 
-[Functions](Functions.mediawiki)
+[Functions](Functions)
 
-[Graphs](Graphs.mediawiki)
+[Graphs](Graphs)
 
 # Utilities
-[BppSuite](BppSuite.mediawiki)
+[BppSuite](BppSuite)
 
 # References
 
-[Biblio](Publications.md)
+[Biblio](Publications)
 
-[Projects](Related-projects.mediawiki)
+[Projects](Related-projects)
 
-[Statistics](Statistics.mediawiki)
+[Statistics](Statistics)
 
-[Versions](Versions-of-BioPP.mediawiki)
+[Versions](Versions-of-BioPP)
 
 # Help
-[How to contribute](How-to-contribute.mediawiki)
+[How to contribute](How-to-contribute)
 
 
