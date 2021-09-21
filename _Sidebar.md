@@ -1,12 +1,17 @@
+# Presentation of Bio++
+
+[Presentation](The-Bio---Project.mediawiki)
 
 # Installation
 [Installation](Installation.mediawiki)
 
+[Debian](Packaging-for-DEBIAN.mediawiki)
+
+[With Git](Using-Git.md)
+
 [Using CMake](CMake-compilation.mediawiki)
 
 [Simple Compilation](Compilation-of-a-simple-BioPP-program.md)
-
-[Debian](Packaging-for-DEBIAN.mediawiki)
 
 [Compilation on Windows](Compilation-on-Windows.mediawiki)
 
@@ -26,6 +31,8 @@
 
 [Sequences](Sequences.md)
 
+[Likelihoods](Tree-likelihood.md)
+
 [Functions](Functions.mediawiki)
 
 [Graphs](Graphs.mediawiki)
@@ -38,6 +45,10 @@
 [Biblio](Publications.md)
 
 [Projects](Related-projects.mediawiki)
+
+[Statistics](Statistics.mediawiki)
+
+[Versions](Versions-of-BioPP.mediawiki)
 
 # Help
 [How to contribute](How-to-contribute.mediawiki)
