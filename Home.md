@@ -15,6 +15,20 @@ Welcome to the bpp-documentation wiki!
 
 [Compilation on Windows](Compilation-on-Windows)
 
+# Utilities
+[BppSuite](BppSuite)
+
+# Bio++ contents
+[Methods & Models](List-of-methods-and-models)
+
+[Sequences](Sequences)
+
+[Likelihoods](Tree-likelihood)
+
+[Functions](Functions)
+
+[Graphs](Graphs)
+
 # Examples of computation 
 [GC3](Compute-GC-content-at-third-codon-positions)
 
@@ -28,19 +42,6 @@ Welcome to the bpp-documentation wiki!
 
 [Simple Compilation](Compilation-of-a-simple-BioPP-program)
 
-# Bio++ contents
-[Methods & Models](List-of-methods-and-models)
-
-[Sequences](Sequences)
-
-[Likelihoods](Tree-likelihood)
-
-[Functions](Functions)
-
-[Graphs](Graphs)
-
-# Utilities
-[BppSuite](BppSuite)
 
 # References
 
