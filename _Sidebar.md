@@ -16,7 +16,7 @@
 [Parametrizable](Implementing-a-Parametrizable-interface.mediawiki)
 
 # Bio++ contents
-[Methods & Models]{List-of-methods-and-models.mediawiki}
+[Methods & Models](List-of-methods-and-models.mediawiki)
 
 [Functions](Functions.mediawiki)
 
