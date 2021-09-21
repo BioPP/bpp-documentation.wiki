@@ -1,3 +1,9 @@
-# Compilations
 
+
+# Compilations
+[Simple Compilation](Compilation-of-a-simple-BioPP-program.md)
 [Compilation on Windows](Compilation-on-Windows.mediawiki)
+
+# Examples of computation 
+[GC3]{Compute-GC-content-at-third-codon-positions.md}
+[Shared polymorphism]{Compute-shared-polymorphism.mediawiki}
