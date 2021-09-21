@@ -1,21 +1,11 @@
 Welcome to the bpp-documentation wiki!
 
-# Presentation of Bio++
-
-[Presentation](The-Bio---Project)
+# [Presentation of Bio++](The-Bio---Project)
 
 # [Installation](Installation)
 
-[Debian](Packaging-for-DEBIAN)
+# [BppSuite](BppSuite)
 
-[With Git](Using-Git)
-
-[Using CMake](CMake-compilation)
-
-[Compilation on Windows](Compilation-on-Windows)
-
-# Utilities
-[BppSuite](BppSuite)
 
 # Bio++ contents
 [Methods & Models](List-of-methods-and-models)
@@ -28,7 +18,20 @@ Welcome to the bpp-documentation wiki!
 
 [Graphs](Graphs)
 
-# Examples of computation 
+# Using Bio++ for programming
+
+## Compilation
+
+[Debian](Packaging-for-DEBIAN)
+
+[With Git](Using-Git)
+
+[Using CMake](CMake-compilation)
+
+[Compilation on Windows](Compilation-on-Windows)
+
+## Examples of computation 
+
 [GC3](Compute-GC-content-at-third-codon-positions)
 
 [Shared polymorphism](Compute-shared-polymorphism)
