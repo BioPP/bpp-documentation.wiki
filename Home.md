@@ -13,8 +13,6 @@ Welcome to the bpp-documentation wiki!
 
 [Using CMake](CMake-compilation)
 
-[Simple Compilation](Compilation-of-a-simple-BioPP-program)
-
 [Compilation on Windows](Compilation-on-Windows)
 
 # Examples of computation 
@@ -22,11 +20,13 @@ Welcome to the bpp-documentation wiki!
 
 [Shared polymorphism](Compute-shared-polymorphism)
 
-[MAF parser](Parse-MAF-files.md)
+[MAF parser](Parse-MAF-files)
 
 [Ancestral reconstrution](Reconstructing-ancestral-sequences)
 
 [Parametrizable](Implementing-a-Parametrizable-interface)
+
+[Simple Compilation](Compilation-of-a-simple-BioPP-program)
 
 # Bio++ contents
 [Methods & Models](List-of-methods-and-models)
