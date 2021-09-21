@@ -11,7 +11,15 @@
 
 [Shared polymorphism](Compute-shared-polymorphism.mediawiki)
 
+# Short description of bio++ contents
+[Functions](Functions.mediawiki)
+
+[Graphs](Graphs.mediawiki)
+
 # Utilities
 [BppSuite](BppSuite.mediawiki)
+
+# Help
+[How to contribute](How-to-contribute.mediawiki)
 
 
