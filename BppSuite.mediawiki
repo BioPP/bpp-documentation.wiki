@@ -65,4 +65,4 @@ Many examples are available in the subdirectory of <tt>Examples</tt>.
 
 == Documentation ==
 
-Documentation can be found in [html https://github.com/BioPP/bppsuite/releases/download/v3.0.0/bppsuite.html] and [pdf https://github.com/BioPP/bppsuite/releases/download/v3.0.0/bppsuite.pdf].
+Documentation can be found in [https://github.com/BioPP/bppsuite/releases/download/v3.0.0/bppsuite.html html] and [https://github.com/BioPP/bppsuite/releases/download/v3.0.0/bppsuite.pdf pdf].
