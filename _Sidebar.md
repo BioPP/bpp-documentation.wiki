@@ -1,5 +1,7 @@
 
-# Compilations
+# Installation
+[Installation](Installation.mediawiki)
+
 [Using CMake](CMake-compilation.mediawiki)
 
 [Simple Compilation](Compilation-of-a-simple-BioPP-program.md)
@@ -11,7 +13,11 @@
 
 [Shared polymorphism](Compute-shared-polymorphism.mediawiki)
 
-# Short description of bio++ contents
+[Parametrizable](Implementing-a-Parametrizable-interface.mediawiki)
+
+# Bio++ contents
+[Methods & Models]{List-of-methods-and-models.mediawiki}
+
 [Functions](Functions.mediawiki)
 
 [Graphs](Graphs.mediawiki)
