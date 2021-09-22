@@ -6,7 +6,11 @@ Welcome to the bpp-documentation wiki!
 
 # [BppSuite](https://github.com/BioPP/bppsuite/tree/newlik)
 
-Direct access to bppsuite manual : https://github.com/BioPP/bppsuite/releases/download/v3.0.0/bppsuite.html
+Direct access to bppsuite manual : https://github.com/BioPP/bppsuite/releases/latest/download/bppsuite.html
+
+# [TestNH](https://github.com/BioPP/testnh/tree/newlik)
+
+Direct access to testnh manual : https://github.com/BioPP/testnh/releases/latest/download/testnh.html
 
 # Bio++ contents
 [Methods & Models](List-of-methods-and-models)
