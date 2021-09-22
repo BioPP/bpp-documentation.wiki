@@ -4,7 +4,7 @@ Welcome to the bpp-documentation wiki!
 
 # [Installation](Installation)
 
-# [BppSuite](BppSuite)
+# [BppSuite](https://github.com/BioPP/bppsuite/tree/newlik)
 
 
 # Bio++ contents
