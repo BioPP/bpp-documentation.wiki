@@ -16,7 +16,7 @@ Direct access to testnh manual : https://github.com/BioPP/testnh/releases/latest
 
 ## Tutorial
 
-A tutorial of programs from bppsuite and testnh : https://github.com/BioPP/bpp-documentation/releases/download/v3.0/biopp.pdf
+A tutorial of programs from bppsuite and testnh : https://github.com/BioPP/bpp-documentation/releases/latest/download/biopp.pdf
 # Bio++ contents
 [Methods & Models](List-of-methods-and-models)
 
