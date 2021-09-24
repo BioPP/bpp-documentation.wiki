@@ -24,7 +24,7 @@ Each library is available as <tt>libbpp-core</tt>, <tt>libbpp-seq</tt>, etc. tog
 Compiling from source is necessary when superuser rights are not available or to install Bio++ to a non-standard location (useful when several Bio++ versions coexist on a system).
 Download the source archives individually from GitHub. The compilation and installation procedure is then the same as for compiling the development version.
 
-<tt>libbpp-phyl</tt> depends on [https://eigen.tuxfamily.org Eigen] (version >= 3.8). Ensure it is installed.
+<tt>libbpp-phyl</tt> depends on [https://eigen.tuxfamily.org Eigen3] (version >= 3.8). Ensure it is installed at standard location.
 
 == Development version ==
 
