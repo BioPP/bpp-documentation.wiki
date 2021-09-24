@@ -14,9 +14,10 @@ Direct access to bppsuite manual : https://github.com/BioPP/bppsuite/releases/la
 
 Direct access to testnh manual : https://github.com/BioPP/testnh/releases/latest/download/testnh.html
 
-## Tutorial
+## [Tutorial](https://github.com/BioPP/bpp-documentation/tree/newlik/Tutorial)
 
 A tutorial of programs from bppsuite and testnh : https://github.com/BioPP/bpp-documentation/releases/latest/download/biopp.pdf
+
 # Bio++ contents
 [Methods & Models](List-of-methods-and-models)
 
