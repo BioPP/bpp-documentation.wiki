@@ -1,11 +1,12 @@
 How to install Bio++.
 
-== Lastest release : Bio++ 2.4.1 ==
+== Lastest release : Bio++ 3.0.0 ==
 
 === Ubuntu/Debian packages ===
 
-Bio++ 2.4 packages (<tt>libbpp-core</tt>, <tt>libbpp-seq</tt>, etc.) are available in the Debian Testing repositories (and are subsequently transferred to Debian Stable and Ubuntu). They can be installed using your usual package/program manager.
+Bio++ 3.0 packages (<tt>libbpp-core</tt>, <tt>libbpp-seq</tt>, etc.) are available in the Debian Testing repositories (and are subsequently transferred to Debian Stable and Ubuntu). They can be installed using your usual package/program manager.
 
+  
 === RPM packages ===
 
 RPM packages (version >= 2.0.3) are available at [http://download.opensuse.org/repositories/home:/jdutheil:/ http://download.opensuse.org/repositories/home:/jdutheil:].
@@ -22,6 +23,8 @@ Each library is available as <tt>libbpp-core</tt>, <tt>libbpp-seq</tt>, etc. tog
 
 Compiling from source is necessary when superuser rights are not available or to install Bio++ to a non-standard location (useful when several Bio++ versions coexist on a system).
 Download the source archives individually from GitHub. The compilation and installation procedure is then the same as for compiling the development version.
+
+<tt>libbpp-phyl</tt> depends on [https://eigen.tuxfamily.org Eigen] (version >= 3.8). Ensure it is installed.
 
 == Development version ==
 
