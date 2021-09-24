@@ -4,14 +4,19 @@ Welcome to the bpp-documentation wiki!
 
 # [Installation](Installation)
 
-# [BppSuite](https://github.com/BioPP/bppsuite/tree/newlik)
+# Softwares
+
+## [BppSuite](https://github.com/BioPP/bppsuite/tree/newlik)
 
 Direct access to bppsuite manual : https://github.com/BioPP/bppsuite/releases/latest/download/bppsuite.html
 
-# [TestNH](https://github.com/BioPP/testnh/tree/newlik)
+## [TestNH](https://github.com/BioPP/testnh/tree/newlik)
 
 Direct access to testnh manual : https://github.com/BioPP/testnh/releases/latest/download/testnh.html
 
+## Tutorial
+
+A tutorial of programs from bppsuite and testnh : https://github.com/BioPP/bpp-documentation/releases/download/v3.0/biopp.pdf
 # Bio++ contents
 [Methods & Models](List-of-methods-and-models)
 
