@@ -32,6 +32,7 @@ Bio++ is designed in an extensible object-oriented way, in the C++ language.
   <li>Support for NHX and Nexus formats.</li>
 </ul>
 
+<!--
 <h4>Phylogenetic reconstuction methods</h4>
 <ul>
   <li>Parsimony (NNI)</li>
@@ -41,6 +42,7 @@ Bio++ is designed in an extensible object-oriented way, in the C++ language.
   <li>Mixed distance/ML tree reconstruction (iterative approaches).</li>
   <li>Tree consensus methods, bipartitions, bootstrap value computations.</li>
 </ul>
+-->
 
 <h4>Substitution models</h4>
 <ul>
