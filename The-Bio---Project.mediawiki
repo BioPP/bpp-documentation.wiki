@@ -47,22 +47,24 @@ Bio++ is designed in an extensible object-oriented way, in the C++ language.
 <h4>Substitution models</h4>
 <ul>
   <li>JC, K80, T92, F84, HKY85, TN93, GTR and more for nucleotides,</li>
-  <li>JC, DSO78, JTT92 + any PAML-formated model description for proteins, with possibility to estimate equilibrium frequencies.</li>
-  <li>Various codon models: Muse &amp; Gaut 1994, Yang &amp; Nielsen 1998, Goldman &amp; Yang 1994 + user-defined.</li>
+  <li>JC, DSO78, JTT92, WAG01, LG08, sets of models of LLG08, CAT and LG10 + any PAML-formated model description for proteins, with possibility to estimate equilibrium frequencies.</li>
+  <li>Various codon models: MG94, GY94, YN98, DFP07, SENCA, RELAX + user-defined.</li>
   <li>Support for rate-across sites models, with virtually any probability distribution, allowing for invariant classes.</li>
   <li>Covarion models.</li>
   <li>Model including gaps.</li>
   <li>Global clock tree likelihood models.</li>
   <li>Virtually any kind of non-homogeneous model is supported!</li>
-  <li>Mixed models, including PAML's M1, M2, M3, M7 and M8.</li>
+  <li>Mixed models, including PAML's M1, M2, M3, M7, M8, M10.</li>
 </ul>
 
 <h4>Molecular evolution tools</h4>
 <ul>
   <li>Parameter estimation under maximum likelihood.</li>
+  <li>Sequence Simulation
   <li>Ancestral states reconstructions: Marginal likelihood.</li>
   <li>(Weighted) substitution mapping.</li>
   <li>Sequences simulation under any substitution model, homogeneous or not.</li>
+  <li>Posterior probabilities and means in mixture models.</li>
 </ul>
 
 <h3>Population genetics</h3>
