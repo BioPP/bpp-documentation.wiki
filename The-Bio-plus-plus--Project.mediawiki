@@ -56,7 +56,9 @@ Bio++ is designed in an extensible object-oriented way, in the C++ language.
   <li>Extension of "simple" models with specific rate multiplicators for given sets of substitutions.</li>
   <li>Model including gaps RE08</li>
   <li>Models on discrete numeric alphabets, Binary model, Equiprobable model
-  <li></li>
+</ul>
+
+<ul>
   <li>Global clock tree likelihood processes.</li>
   <li>Either Stationary or non-stationary processes, available through root frequency definitions.</li>
   <li>Virtually any kind of non-homogeneous process is supported!</li>
