@@ -310,7 +310,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |}
 
 <!--
-== Phylogenetics == 
+ == Phylogenetics == 
 
 {| class="wikitable"
 |-
@@ -589,6 +589,47 @@ These models can be used for pairwise distance estimation, likelihood estimation
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
+| M8a model
+| <code>YNGKP_M8a</code>
+| bpp-phyl
+| mixture of YN98 class models
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+| M10 model
+| <code>YNGKP_M10</code>
+| bpp-phyl
+| mixture of YN98 class models
+| [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
+|
+|-
+| RELAX model
+| <code>RELAX</code>
+| bpp-phyl
+| mixed model with 3 selection rates, raised to a power, to estimate relaxation of selection
+| [DOI: 10.1093/molbev/msu400 Joel et al (2014)]
+|
+|-
+| SENCA model
+| <code>SENCA</code>
+| bpp-phyl
+| model with 3 layers of substitution to study AA selection and codon usage bias
+| [10.1093/gbe/evw165 Pouyet et al (2016)]
+|
+|-
+| DFP model
+| <code>DFP07</code>
+| bpp-phyl
+| model in which non-synonymous rates follow given amino-acids rates
+| [https://doi.org/10.1093/molbev/msl175 Doron-Fagenboim et al (2007)]
+|
+|-
+| Multiple substitution model
+| <code>KCM</code>
+| bpp-phyl
+| model allowing multiple substitutions in a given register (or all), given position specific nucleotidic models.
+| [doi: 10.1093/molbev/msu196 Zaheri et al (2014)]
+|
 |}
 
 === Covarion models ===
