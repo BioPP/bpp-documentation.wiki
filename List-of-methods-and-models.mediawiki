@@ -607,14 +607,14 @@ These models can be used for pairwise distance estimation, likelihood estimation
 | <code>RELAX</code>
 | bpp-phyl
 | mixed model with 3 selection rates, raised to a power, to estimate relaxation of selection
-| [DOI: 10.1093/molbev/msu400 Joel et al (2014)]
+| [https://doi.org/10.1093/molbev/msu400 Joel et al (2014)]
 |
 |-
 | SENCA model
 | <code>SENCA</code>
 | bpp-phyl
 | model with 3 layers of substitution to study AA selection and codon usage bias
-| [10.1093/gbe/evw165 Pouyet et al (2016)]
+| [https://doi.org/10.1093/gbe/evw165 Pouyet et al (2016)]
 |
 |-
 | DFP model
@@ -628,7 +628,7 @@ These models can be used for pairwise distance estimation, likelihood estimation
 | <code>KCM</code>
 | bpp-phyl
 | model allowing multiple substitutions in a given register (or all), given position specific nucleotidic models.
-| [doi: 10.1093/molbev/msu196 Zaheri et al (2014)]
+| [https://doi.org/10.1093/molbev/msu196 Zaheri et al (2014)]
 |
 |}
 
