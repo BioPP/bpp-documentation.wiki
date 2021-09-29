@@ -1,12 +1,8 @@
 # Computing the likelihood of a sequence alignment
 
-Note: This chapter describes the new likelihood framework, under active development, available only under the "newlik" branch for the GIT repository.
-The code described here IS NOT YET available in the stable version of Bio++ !
-
-## Simple or double recursive algorithm
-
 Two algorithms exist for computing the likelihood of a sequence alignment given a phylogenetic tree and model of sequence evolution. These algorithms are called "simple recursive" (R) and "double recursive" (DR). They are described in detail in Felsenstein's book.
-The R algorithm uses less memory than the DR one, and is faster as it involves only one recursion to compute the likelihood. The DR algorithm however, enables the direct computation of likelihood change after a nearest neighbor interchange (NNI), and is therefore used when the topology of the tree is optimized. Another nice property of the DR algorithm is that it allows the fast computation of ancestral sequences and substitution mapping, while this would involve additional recursion with a R algorithm.
+The R algorithm uses less memory than the DR one, and is faster as it involves only one recursion to compute the likelihood (forward recursion, aka from the leaves to the root). The DR algorithm however, enables the direct computation of conditional likelihoods everywhere in the tree using a forward and backward (ie from the root to the leaves) recursion. DR recursion needs more memory then R recursion, but is useful to fetch branch specific posterior values, for the fast computation of ancestral sequences and substitution mapping, while this would involve additional recursion with a R algorithm. It is also useful to fasten computations that involve topology change, like nearest neighbor interchange (NNI). .
+
 
 The classes performing both type of computations are called RTreeLikelihood and DRTreeLikelihood. They both inherit from the generic TreeLikelihood interface, and therefore have many methods in common. The difference between these two classes lies in their internal data structure, used for storing all conditional likelihood. These are called RTReeLikelihoodData and DRTreeLikelihoodData. You will most likely never have to worry about those classes, as they are used internally by the likelihood classes, unless you want to create your own likelihood class.
 
