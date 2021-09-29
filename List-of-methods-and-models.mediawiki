@@ -309,6 +309,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 | Streaming is performed on alignment blocks. Meta information, including quality scores are supported. Uses specific classes for alignment blocks and sequences.
 |}
 
+<!--
 == Phylogenetics == 
 
 {| class="wikitable"
@@ -332,6 +333,8 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 |}
+
+-->
 
 == Substitution models ==
 
