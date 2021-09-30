@@ -25,10 +25,13 @@ Several implementations of SubstitutionProcess are available, and are described 
 
 The SimpleSubstitutionProcess class implements the simplest model of sequence evolution, defined by a single SubstitutionModel object passed as argument. The process assumes that all branches and all sites share the same substitution model (model homogeneous in time and in sites).
 
-### RAS model
+### RAS substitution process
 
 The RateAcrossSitesSubstitutionProcess class implements Yang's Rate-across-sites model of rate variation. It is very similar to the SimpleSubstitutionProcess, but takes as argument as extra parameter a RateDistribution object, describing the discrete distribution of rates to use (typically a discretized gamma distribution).
 
+### Non-homogeneous substitution process
+
+In the NonHomogeneousSubstitutionProcess, different models are applied to branches of the tree, specific root frequencies distribution can be used, and distributions of substitution rates across sites.
 
 # References
 
