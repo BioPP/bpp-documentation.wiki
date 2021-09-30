@@ -33,6 +33,10 @@ The RateAcrossSitesSubstitutionProcess class implements Yang's Rate-across-sites
 
 In the NonHomogeneousSubstitutionProcess, different models are applied to branches of the tree, specific root frequencies distribution can be used, and distributions of substitution rates across sites.
 
+### SubstitutionProcessCollectionMember
+
+The management of several substitution processes that share objects (models, trees, root frequencies, ...) can be done through SubstitutionProcessCollection, which will own all these objects, plus processes known as SubstitutionProcessCollectionMembers. Typically these processes are non-homogeneous).
+ 
 # References
 
 * Felsenstein, J. 2004. Inferring Phylogenies. Sinauer Associates, Sunderland, Mass.
