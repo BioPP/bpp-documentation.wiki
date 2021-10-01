@@ -11,17 +11,18 @@ Finally, you can print a summary of your analysis, for example, the mean and sta
 This code works with bio++ version 2.1.0.
 
 ```C++
-#include <Bpp/Seq/Alphabet.all>
-#include <Bpp/Seq/Container.all>
+#include <Bpp/Seq/Alphabet/DNA.h>
+#include <Bpp/Seq/Container/VectorSiteContainer.h>
 #include <Bpp/Seq/Sequence.h>
-#include <Bpp/Seq/GeneticCode.all>
+#include <Bpp/Seq/GeneticCode/StandardGeneticCode.h>
 #include <Bpp/Seq/SequenceTools.h>
 #include <Bpp/Seq/CodonSiteTools.h>
 #include <Bpp/Seq/Container/VectorSequenceContainer.h>
+#include <Bpp/Seq/Container/SiteContainerTools.h>
 #include <Bpp/Seq/Io/Fasta.h>
 #include <Bpp/Seq/Io/Phylip.h>
 
-#include <Bpp/Utils.all>
+#include <Bpp/Utils/AttributesTools.h>
 #include <Bpp/Numeric/VectorTools.h>
 
 #include <unistd.h>
@@ -34,17 +35,15 @@ using namespace bpp;
 
 int main (int argc, char* argv[]){
 	
-string nameSeq = "Your_alignment.fasta";
+string nameSeq = "lysozymeLarge.fasta";
 Fasta Fst;
  
-const NucleicAlphabet *alpha = new DNA();
-SequenceContainer * seqCont = Fst.readSequences(nameSeq , alpha);
-VectorSiteContainer * sequences = new VectorSiteContainer( *seqCont);
-VectorSiteContainer * vs3pos = new VectorSiteContainer(sequences->getSequencesNames(),sequences->getAlphabet());
+auto alpha = std::make_shared<DNA>();
+auto seqCont = std::shared_ptr<VectorSequenceContainer>(Fst.readSequences(nameSeq , alpha.get()));
+auto sequences = std::make_shared<VectorSiteContainer>( *seqCont);
+auto vs3pos = std::make_shared<VectorSiteContainer>(sequences->getSequencesNames(),sequences->getAlphabet());
  
-delete seqCont;
-
-unsigned int numberSites = sequences->getNumberOfSites();
+auto numberSites = seqCont->getSequence(0).size();
  
 if((numberSites % 3) != 0){
   throw Exception("Sequence size is not a multiple of three!!!");
@@ -62,15 +61,15 @@ for(unsigned int i = 0; i < numberSites; i++){
 }
  
 /** bootstrap the sites **/
-unsigned int numBoot = 1000;
-unsigned int numSP = sequences->getNumberOfSequences();
+size_t numBoot = 1000;
+auto numSP = sequences->getNumberOfSequences();
  
 LinearMatrix<double> bootGC(numBoot, numSP);
 for(unsigned int i = 0; i < numBoot; i++){
   ApplicationTools::displayGauge(i, numBoot, '=', "Bootstrap : ");
  
   /** Bootstrap the whole matrix at once **/
-  VectorSiteContainer* BootSites =  SiteContainerTools::bootstrapSites(* vs3pos);
+  auto  BootSites=dynamic_cast<VectorSiteContainer*>(SiteContainerTools::bootstrapSites(* vs3pos));
   BootSites->reindexSites();
  
   for(unsigned int j = 0; j < numSP; j++){
@@ -79,20 +78,18 @@ for(unsigned int i = 0; i < numBoot; i++){
   }
  
 }
- 
+
+cout << endl;
 for(unsigned int j = 0; j < numSP; j++){
   vector<double> GC;
   for(unsigned int i = 0; i < bootGC.getNumberOfRows(); i++){
     GC.push_back(bootGC(i, j));
   }
-  const Sequence & seq = sequences->getSequence(j);
+  const Sequence & seq = seqCont->getSequence(j);
   double meanGC = VectorTools::mean<double, double>(GC);
   double sdGC   = VectorTools::sd<double, double>(GC);
   cout << seq.getName() << "  " << meanGC << "  " << sdGC << endl;
 }  
- 
-delete alpha;
-delete vs3pos;
  
 return 0;
 }
