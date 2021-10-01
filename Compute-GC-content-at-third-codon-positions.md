@@ -8,7 +8,7 @@ This is a simple problem that will help you to explore the VectorSiteContainer c
 You can assess the variance of the GC-content using a bootstrap analysis. You have to bootstrap the whole matrix at once and store the GC content of each sequence in a matrix.
 Finally, you can print a summary of your analysis, for example, the mean and standard deviation of the bootstrapped GC content distribution.
 
-This code works with bio++ version 2.1.0.
+This code works with bio++ version 3.0.0.
 
 ```C++
 #include <Bpp/Seq/Alphabet/DNA.h>
