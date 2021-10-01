@@ -95,12 +95,6 @@ Result:
   }
 </source>
 
-== Status ==
-
-=== Changelog ===
-
- 2015-07-27 Initial merge in master
-
 === To Do ===
 
 * Graph interface is quite empty. When the reference implementation SimpleGraph is stable, the methods will be copied to the interface.
