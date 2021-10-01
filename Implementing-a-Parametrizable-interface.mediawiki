@@ -1,4 +1,4 @@
-In order to create a class with parameters, you need not implement all functions from the [http://biopp.univ-montp2.fr/BioPP/Documents/ClassDocumentation/NumCalc/html/classbpp_1_1Parametrizable.html Parametrizable] interface . The [http://biopp.univ-montp2.fr/BioPP/Documents/ClassDocumentation/NumCalc/html/classbpp_1_1AbstractParametrizable.html AbstractParametrizable] abstract class offers a basic implementation that should fit a majority of cases.
+In order to create a class with parameters, you need not implement all functions from the [http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/classbpp_1_1Parametrizable.html Parametrizable] interface . The [http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/classbpp_1_1AbstractParametrizable.html AbstractParametrizable] abstract class offers a basic implementation that should fit a majority of cases.
 One therefore only need to extend the class by public inheritence:
 <source lang="cpp">
 using namespace bpp;
