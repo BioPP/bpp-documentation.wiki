@@ -19,6 +19,18 @@ Direct access to testnh manual : https://github.com/BioPP/testnh/releases/latest
 A tutorial of programs from bppsuite and testnh : https://github.com/BioPP/bpp-documentation/releases/latest/download/biopp.pdf
 
 # Bio++ contents
+
+## Doxies
+
+[bpp-core](pbil.univ-lyon1.fr/bpp-doc/bpp-core)
+
+[bpp-seq](pbil.univ-lyon1.fr/bpp-doc/bpp-seq)
+
+[bpp-phyl](pbil.univ-lyon1.fr/bpp-doc/bpp-phyl)
+
+[bpp-popgen](pbil.univ-lyon1.fr/bpp-doc/bpp-popgen)
+
+## Description
 [Methods & Models](List-of-methods-and-models)
 
 [Sequences](Sequences)
