@@ -17,7 +17,7 @@ Here is a list of methods available in the Bio++ libraries, with appropriate cla
 |
 |-
 | Sequence with annotations
-| <code>SequenceWithAnnotation</code>
+| <code>[https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceWithAnnotation.html SequenceWithAnnotation]</code>
 | bpp-seq
 |
 |-
