@@ -49,7 +49,7 @@ A tutorial of programs from bppsuite and testnh : https://github.com/BioPP/bpp-d
 
 [MAF parser](Parse-MAF-files)
 
-[Ancestral reconstrution](Reconstructing-ancestral-sequences)
+<!-- [Ancestral reconstrution](Reconstructing-ancestral-sequences) -->
 
 [Parametrizable](Implementing-a-Parametrizable-interface)
 
