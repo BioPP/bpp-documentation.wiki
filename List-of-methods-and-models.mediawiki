@@ -108,7 +108,7 @@ Here is a list of methods available in the Bio++ libraries, with appropriate cla
 |-
 | Compute heterozygosity
 | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SymbolListTools.html#af989c41b1195855cd3274fa8093babca
-bpp::SymbolListTools::heterozygosity]
+ bpp::SymbolListTools::heterozygosity]
 | bpp-seq
 | Sites
 |
