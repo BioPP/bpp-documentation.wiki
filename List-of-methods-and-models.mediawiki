@@ -12,37 +12,37 @@ Here is a short list of methods available in the Bio++ libraries, with appropria
 ! References / Links / Notes
 |-
 | Simple sequence data structure
-| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1BasicSequence.html BasicSequence]
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1BasicSequence.html BasicSequence]
 | style=white-space:nowrap | bpp-seq
 |
 |-
 | Sequence with annotations
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceWithAnnotation.html SequenceWithAnnotation]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceWithAnnotation.html SequenceWithAnnotation]
 | bpp-seq
 |
 |-
 | Sequence with quality scores
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceWithQuality.html SequenceWithQuality]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceWithQuality.html SequenceWithQuality]
 | bpp-seq
 |
 |-
 | Simple container of sequences
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1VectorSequenceContainer.html VectorSequenceContainer]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1VectorSequenceContainer.html VectorSequenceContainer]
 | bpp-seq
 | Provides access and edit by id and by index
 |-
 | Alignment container, optimized for sequence access
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1AlignedSequenceContainer.html AlignedSequenceContainer]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1AlignedSequenceContainer.html AlignedSequenceContainer]
 | bpp-seq
 | Sequence access is O(1), site access is O(n), where n is the number of sequences.
 |-
 | Alignment container, optimized for site access
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1VectorSiteContainer.html VectorSiteContainer]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1VectorSiteContainer.html VectorSiteContainer]
 | bpp-seq
 | Sequence access is O(l), site access is O(1), where l is the number of sites.
 |-
 | Alignment container, optimized for memory usage
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1CompressedVectorSiteContainer.html CompressedVectorSiteContainer]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1CompressedVectorSiteContainer.html CompressedVectorSiteContainer]
 | bpp-seq
 | Same efficiency as <code>VectorSiteContainer</code>, yet with reduced memory footprint. Sequence edition is not possible, and meta information such as original position  or any inherited attribute is lost.
 |-
@@ -59,67 +59,67 @@ Here is a short list of methods available in the Bio++ libraries, with appropria
 ! References / Links / Notes
 |-
 | Sequence manipulations
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceTools.html SequenceTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceTools.html SequenceTools]
 | style=white-space:nowrap | bpp-seq
 | Sequences
 | Get a subsequence, concatenate sequences, etc.
 |-
 | <i>In silico</i> molecular biology
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceTools.html SequenceTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceTools.html SequenceTools]
 | bpp-seq
 | Sequences
 | Complement, reverse, transcribe, reverse-transcribe, revert, etc.
 |-
 | Remove or replace stop codons
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceTools.html SequenceTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceTools.html SequenceTools]
 | bpp-seq
 | Sequences
 |
 |-
 | Remove or replace gaps and unresolved characters
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceTools.html SequenceTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteTools.html SiteTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SymbolListTools.html SymbolListTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceTools.html SequenceTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteTools.html SiteTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SymbolListTools.html SymbolListTools]
 | bpp-seq
 | Both
 |
 |-
 | Get percent identity
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceTools.html#a884458c974430110fc95a77a392cbefb bpp::SequenceTools::getPercentIdentity]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceTools.html#a884458c974430110fc95a77a392cbefb bpp::SequenceTools::getPercentIdentity]
 | bpp-seq
 | Sequences
 |
 |-
 | Count characters, compute GC content
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceTools.html SequenceTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteTools.html SiteTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SymbolListTools.html SymbolListTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceTools.html SequenceTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteTools.html SiteTools], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SymbolListTools.html SymbolListTools]
 | bpp-seq
 | Both
 |
 |-
 | Tell if a site has gaps, unresolved characters, stop codon or is constant, has a singleton, etc.
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteTools.html SiteTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteTools.html SiteTools]
 | bpp-seq
 | Sites
 |
 |-
 | Tell if a site is parsimony informative
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SymbolListTools.html#a56ee2bf07be4161a3a494e1b13dc60ed bpp::SymbolListTools::isParsimonyInformativeSite]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SymbolListTools.html#a56ee2bf07be4161a3a494e1b13dc60ed bpp::SymbolListTools::isParsimonyInformativeSite]
 | bpp-seq
 | Sites
 |
 |-
 | Compute heterozygosity
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SymbolListTools.html#af989c41b1195855cd3274fa8093babca bpp::SymbolListTools::heterozygosity]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SymbolListTools.html#af989c41b1195855cd3274fa8093babca bpp::SymbolListTools::heterozygosity]
 | bpp-seq
 | Sites
 |
 |-
 | Compute Shannon entropy and factorial variability
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SymbolListTools.html#afaadc5ac05f23289b34a217cf7aa7e91 bpp::SymboListTools::variabilityShannon] 
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SymbolListTools.html#afaadc5ac05f23289b34a217cf7aa7e91 bpp::SymboListTools::variabilityShannon] 
 | bpp-seq
 | Sites
 |
 |-
 | Compute joint entropy and mutual information
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SymbolListTools.html#a9ee7a8266c761d099814df4a82ae5af7 bpp::SiteTools::jointEntropy]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SymbolListTools.html#a9ee7a8266c761d099814df4a82ae5af7 bpp::SiteTools::jointEntropy]
 | bpp-seq
 | Sites
 | Takes two sites as input
@@ -136,55 +136,55 @@ Here is a short list of methods available in the Bio++ libraries, with appropria
 ! References / Links / Notes
 |-
 | Append containers
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html#a912994158ccd22139db365bea5a0051c bpp::SequenceContainerTools::append]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceContainerTools.html#a912994158ccd22139db365bea5a0051c bpp::SequenceContainerTools::append]
 | style=white-space:nowrap | bpp-seq
 | no
 |
 |-
 | Merge containers
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html#ab4b753074ea8e3efeab84b3ae6177895 bpp::SequenceContainerTools::merge]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceContainerTools.html#ab4b753074ea8e3efeab84b3ae6177895 bpp::SequenceContainerTools::merge]
 | bpp-seq
 | no
 |
 |- 
 | Convert container type / alphabet, extract specific positions / sequences
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html bpp::SequenceContainerTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceContainerTools.html bpp::SequenceContainerTools]
 | bpp-seq
 | no
 | Several methods available, check the API documentation for details
 |-
 | Compute frequencies, GC content, etc.
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html#a2891be5fa321157adb29b9cdfb6cb492 bpp::SequenceContainerTools::getCounts]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceContainerTools.html#a2891be5fa321157adb29b9cdfb6cb492 bpp::SequenceContainerTools::getCounts]
 | bpp-seq
 | no
 | Several methods available, check API documentation of the class.
 |-
 | Filter sites according to gap and unresolved character content
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html bpp::SiteContainerTools]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteContainerTools.html bpp::SiteContainerTools]
 | bpp-seq
 | yes
 | Several methods available, check API documentation of the class.
 |-
 | Get consensus sequence
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#ad69b6dc2728abc7ce2aa28c60eb96a02 bpp::SiteContainerTools::getConsensus]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteContainerTools.html#ad69b6dc2728abc7ce2aa28c60eb96a02 bpp::SiteContainerTools::getConsensus]
 | bpp-seq
 | yes
 |
 |-
 | Sample or bootstrap sites
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#aa98da937296e18ddabdf384847bb2a9b bpp::SiteContainerTools::sampleSites], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#a2b4c4e0b8b675a8fe604d3b8454f470b bpp::SiteContainerTools::bootstrapSites]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteContainerTools.html#aa98da937296e18ddabdf384847bb2a9b bpp::SiteContainerTools::sampleSites], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteContainerTools.html#a2b4c4e0b8b675a8fe604d3b8454f470b bpp::SiteContainerTools::bootstrapSites]
 | bpp-seq
 | yes
 |
 |-
 | Compute similarity matrix
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#ae2428ad4089f9339402bf407327bc293 SiteContainerTools::computeSimilarityMatrix]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteContainerTools.html#ae2428ad4089f9339402bf407327bc293 SiteContainerTools::computeSimilarityMatrix]
 | bpp-seq
 | yes
 |
 |-
 | Compare alignments
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#a39e9a2818f7dcb8ad69a71d339b7ef2f bpp::SiteContainerTools::getColumnScores] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#a8fa79c72e80ae906e4508553a2fac1aa bpp::SiteContainerTools::getSumOfPairsScores]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteContainerTools.html#a39e9a2818f7dcb8ad69a71d339b7ef2f bpp::SiteContainerTools::getColumnScores] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SiteContainerTools.html#a8fa79c72e80ae906e4508553a2fac1aa bpp::SiteContainerTools::getSumOfPairsScores]
 | bpp-seq
 | yes
 | These scores are used in the Heads-or-Tails or Guidance methods to assess alignment reliability.
@@ -205,7 +205,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 ! References / Links / Notes
 |-
 | Probabilistic Fasta
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Pasta.html Pasta]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Pasta.html Pasta]
 | style=white-space:nowrap | bpp-seq
 | yes
 | yes
@@ -213,7 +213,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Mase
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Mase.html Mase]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Mase.html Mase]
 | bpp-seq
 | yes
 | yes
@@ -221,7 +221,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Clustal
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Clustal.html Clustal]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Clustal.html Clustal]
 | bpp-seq
 | yes
 | yes
@@ -229,7 +229,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip sequential
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -237,7 +237,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip interleaved
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -245,7 +245,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip sequential, extended (for PAML and PhyML)
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -253,7 +253,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip interleaved, extended (for PAML and PhyML)
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -261,7 +261,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Nexus
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1NexusIOSequence.html NexusIOSequence]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1NexusIOSequence.html NexusIOSequence]
 | bpp-seq
 | yes
 | no
@@ -269,7 +269,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | GenBank
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1GenBank.html GenBank]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1GenBank.html GenBank]
 | bpp-seq
 | yes
 | no
@@ -277,7 +277,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 | Only raw sequences are imported, annotations are ignored.
 |-
 | DCSE
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1DCSE.html DCSE]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1DCSE.html DCSE]
 | bpp-seq
 | yes
 | no
@@ -285,7 +285,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 | Format used by the Dedicated Comparative Sequence Editor, which could encode RNA secondary structure. Does not seem to be maintained anymore?
 |-
 | Stockholm
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Stockholm.html Stockholm]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1Stockholm.html Stockholm]
 | bpp-seq
 | no
 | yes
@@ -321,13 +321,13 @@ Supported formats are here listed with there corresponding parser classes. It is
 ! Links
 |-
 | Neighbor Joining
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1NeighborJoining.html NeighborJoining]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1NeighborJoining.html NeighborJoining]
 | bpp-phyl
 | [http://www.ncbi.nlm.nih.gov/pubmed/3104615 Saitou and Nei (1986)]
 |
 |-
 | BioNJ
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1BioNJ.html BioNJ]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1BioNJ.html BioNJ]
 | bpp-phyl
 | [http://www.ncbi.nlm.nih.gov/pubmed/9254330 Gascuel (1997)]
 |
@@ -354,84 +354,84 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Jukes-Cantor model for nucleotides
-| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1JCnuc.html JCnuc]
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1JCnuc.html JCnuc]
 | style=white-space:nowrap | bpp-phyl
 | 
 | Jukes & Cantor (1969), Evolution of proteins molecules, 121-123 in Mammalian protein metabolism
 |
 |-
 | Kimura 1980
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1K80.html K80]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1K80.html K80]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/6928979 Kimura (1980)]
 |
 |-
 | Felsenstein 1981
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1F81.html F81]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1F81.html F81]
 | bpp-phyl
 | 
 | Felsenstein J. (1981), J Mol Evol. 1981;17(6):368-76. 
 |
 |-
 | Felsenstein 1984
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1F84.html F84]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1F84.html F84]
 | bpp-phyl
 | 
 | Felsenstein (1984), Phylip version 2.6
 |
 |-
 | Hasegawa, Kishino & Yano 1985
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1HKY85.html HKY85]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1HKY85.html HKY85]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/3934395 Hasegawa et al. (1985)]
 |
 |-
 | Tamura 92
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1T92.html T92]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1T92.html T92]
 | bpp-phyl
 | for strong transition-transversion and G+C content biases
 | [http://www.ncbi.nlm.nih.gov/pubmed/1630306 Tamura (1992)]
 |
 |-
 | Tamura & Nei 1993
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1TN93.html TN93]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1TN93.html TN93]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/8336541 Tamura & Nei (1993)]
 |
 |-
 | General Time-Reversible substitution model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1GTR.html GTR]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1GTR.html GTR]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/8064867 Yang (1994)]
 |
 |-
 | Lobry 1995
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1L95.html L95]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1L95.html L95]
 | bpp-phyl
 | No-strand bias
 | [http://www.ncbi.nlm.nih.gov/pubmed/7723059 Lobry (1995)]
 |
 |-
 | Rhetsky & Nei 1995
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RN95.html RN95]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1RN95.html RN95]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/7877488 Rzhetsky and Nei (1995)]
 |
 |-
 | style=white-space:nowrap | RN95∩L95
-| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RN95s.html RN95s]
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1RN95s.html RN95s]
 | bpp-phyl
 | Intersection of models RN95 and L95
 | [http://www.ncbi.nlm.nih.gov/pubmed/7723059 Lobry (1995)]
 |
 |-
 | Strand symmetric reversible model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1SSR.html SSR]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1SSR.html SSR]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/17319744 Hobolth et al. (2007)]
@@ -451,91 +451,91 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Jukes-Cantor model for proteins
-| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1JCprot.html JCprot69]
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1JCprot.html JCprot69]
 | style=white-space:nowrap | bpp-phyl
 | 
 | Jukes & Cantor (1969), Evolution of proteins molecules, 121-123 in Mammalian protein metabolism
 |
 |-
 | Dayhoff, Schwartz & Orcutt
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1DSO78.html DSO78]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1DSO78.html DSO78]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/15483331 Kosiol & Goldman (2005)]
 |
 |-
 | Jones, Taylor & Thornton 1992
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1JTT92.html JTT92]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1JTT92.html JTT92]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/1633570 Jones et al. (1992)]
 |
 |-
 | Whelan & Goldman 2001
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1WAG01.html WAG01]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1WAG01.html WAG01]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/11319253 Whelan & Goldman (2001)]
 |
 |-
 | CAT model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LGL08__CAT.html  LGL08_CAT]  
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1LGL08__CAT.html  LGL08_CAT]  
 | bpp-phyl
 | See LGL08 models
 | [http://www.ncbi.nlm.nih.gov/pubmed/15014145 Lartillot & Philippe (2004)]<br />[http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | Le & Gascuel 2008
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LG08.html LG08]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1LG08.html LG08]
 | bpp-phyl
 | mixture substitution model for proteins
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | EX2 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__EX2.html LLG08_EX2]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1LLG08__EX2.html LLG08_EX2]
 | bpp-phyl
 | mixture model: buried/exposed sites
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | EX3 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__EX3.html LLG08_EX3]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1LLG08__EX3.html LLG08_EX3]
 | bpp-phyl
 | mixture model: buried/intermediate/highly exposed sites
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | EH0 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__EH0.html LLG08_EH0]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1LLG08__EH0.html LLG08_EH0]
 | bpp-phyl
 | mixture model: helix/elongated/other sites
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | UL2 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__UL2.html LLG08_UL2]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1LLG08__UL2.html LLG08_UL2]
 | bpp-phyl
 | mixture of 2 models built by unsupervised method
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | UL3 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__UL3.html LLG08_UL3]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1LLG08__UL3.html LLG08_UL3]
 | bpp-phyl
 | mixture of 3 models, Q1, Q2, Q3 built by unsupervised method
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | The Coala branch-heterogeneous amino-acid substitution model. 
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1Coala.html Coala]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1Coala.html Coala]
 | bpp-phyl
 | [https://pubmed.ncbi.nlm.nih.gov/23475623/ Groussin et al. (2013)]
 | 
 |
 |-
 | Custom model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1UserProteinSubstitutionModel.html UserProteinSubstitutionModel]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1UserProteinSubstitutionModel.html UserProteinSubstitutionModel]
 | bpp-phyl
 | model customizable by user
 | 
@@ -555,105 +555,105 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Goldman & Yang 1994
-| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1GY94.html GY94]
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1GY94.html GY94]
 | style=white-space:nowrap | bpp-phyl
 | uses biochemical distances between residues
 | [http://www.ncbi.nlm.nih.gov/pubmed/7968486 Goldman & Yang (1994)]
 |
 |-
 | Muse & Gaut 1994
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1MG94.html MG94]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1MG94.html MG94]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/7968485 Muse & Gaut (1994)]
 |
 |-
 | Yang & Nielsen 1998
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YN98]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YN98.html YN98]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/9401352 Yang & Nielsen (1998)]
 |
 |-
 | M0 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YNGKP_M0]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YN98.html YNGKP_M0]
 | bpp-phyl
 | same as YN98 class model
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M1 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M1.html YNGKP_M1]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YNGP__M1.html YNGKP_M1]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M2 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M2.html YNGKP_M2]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YNGP__M2.html YNGKP_M2]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M3 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M3.html YNGKP_M3]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YNGP__M3.html YNGKP_M3]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M7 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M7.html YNGKP_M7]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YNGP__M7.html YNGKP_M7]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M8 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M8.html YNGKP_M8]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YNGP__M8.html YNGKP_M8]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M8a model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M8a.html YNGKP_M8a]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YNGP__M8a.html YNGKP_M8a]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M10 model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M10.html YNGKP_M10]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YNGP__M10.html YNGKP_M10]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | RELAX model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RELAX.html RELAX]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1RELAX.html RELAX]
 | bpp-phyl
 | mixed model with 3 selection rates, raised to a power, to estimate relaxation of selection
 | [https://doi.org/10.1093/molbev/msu400 Joel et al (2014)]
 |
 |-
 | SENCA model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1SENCA.html SENCA]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1SENCA.html SENCA]
 | bpp-phyl
 | model with 3 layers of substitution to study AA selection and codon usage bias
 | [https://doi.org/10.1093/gbe/evw165 Pouyet et al (2016)]
 |
 |-
 | DFP model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1DFP07.html DFP07]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1DFP07.html DFP07]
 | bpp-phyl
 | model in which non-synonymous rates follow given amino-acids rates
 | [https://doi.org/10.1093/molbev/msl175 Doron-Fagenboim et al (2007)]
 |
 |-
 | Multiple substitutions model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1KCM.html KCM]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1KCM.html KCM]
 | bpp-phyl
 | model allowing multiple substitutions in a given register (or all), given position specific nucleotidic models.
 | [https://doi.org/10.1093/molbev/msu196 Zaheri et al (2014)]
@@ -672,14 +672,14 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Tuffley & Steel 1998
-| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1TS98.html TS98]
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1TS98.html TS98]
 | style=white-space:nowrap | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/9401352 Tuffley & Steel (1998)]
 |
 |-
 | Galtier 2001
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1G2001.html G2001]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1G2001.html G2001]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/11319270 Galtier (2001)]
@@ -699,35 +699,35 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | YpR
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YpR.html YpR]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1YpR.html YpR]
 | bpp-phyl
 | Dinucleotides transition model
 | [http://www.ncbi.nlm.nih.gov/pubmed/18001806 Bérard et al. (2008)]
 |
 |-
 | Rivas-Eddy
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08.html RE08]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1RE08.html RE08]
 | bpp-phyl
-| substitution model with gap characters, with specializations to [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08Nucleotide.html nucleotides], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08Protein.html proteins] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08Codon.html codons]
+| substitution model with gap characters, with specializations to [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1RE08Nucleotide.html nucleotides], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1RE08Protein.html proteins] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1RE08Codon.html codons]
 | [http://www.ncbi.nlm.nih.gov/pubmed/18787703 Rivas & Eddy (2008)]
 |
 |-
 | 2-states substitution model
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1BinarySubstitutionModel.html BinarySubstitutionModel]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1BinarySubstitutionModel.html BinarySubstitutionModel]
 | bpp-phyl
 | 
 | 
 |
 |-
 | 2-states substitution model, alternate parameterization
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1TwoParameterBinarySubstitutionModel.html TwoParameterBinarySubstitutionModel]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1TwoParameterBinarySubstitutionModel.html TwoParameterBinarySubstitutionModel]
 | bpp-phyl
 | 
 | 
 |
 |-
 | any states substitution model, with equi-probable sustitutions
-| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1EquiprobableSubstitutionModel.html EquiprobableSubstitutionModel]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1EquiprobableSubstitutionModel.html EquiprobableSubstitutionModel]
 | bpp-phyl
 | 
 | 

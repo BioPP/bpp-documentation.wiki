@@ -14,7 +14,7 @@ Graphes management is split into two classes: Graph which is a pure structure ma
 
 === Graph ===
 
-[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/classbpp_1_1Graph.html bpp::Graph API]
+[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1Graph.html bpp::Graph API]
 
 A Graph only manages the structure : Nodes are linked using Edges. Nodes and Edges are only stored as unsigned ints. A Graph can be directed or not. One can retrieve outgoing / incoming (if applying) neighbours, an edge between two nodes, the reachable leaves from a certain node…
 
@@ -22,20 +22,20 @@ A Graph also knows its observers.
 
 ==== TreeGraph ====
 
-[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/classbpp_1_1TreeGraph.html bpp::TreeGraph API]
+[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1TreeGraph.html bpp::TreeGraph API]
 
 (help text to be written)
 
 === GraphObserver ===
 
-[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/classbpp_1_1GraphObserver.html bpp::GraphObserver API]
+[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1GraphObserver.html bpp::GraphObserver API]
 
 Observers must refer to one peculiar Graph. They subscribe to it when created, so they can be warned when the subject (= observed) Graph is modified. In this way, several Observers can watch to one unique Graph, and they can even manage subparts of this Graph, associate different type of objects to nodes and edges…
 
 ==== AssociationGraphObserver ====
 
 
-[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/classbpp_1_1AssociationGraphObserver.html bpp::AssociationGraphObserver API]
+[http://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1AssociationGraphObserver.html bpp::AssociationGraphObserver API]
 
 This interface allows to associate zero or one object to each node and to each edge of the observed Graph. The object types (classes) associated to the nodes on the one and (noted N), and to the edges on the other hand (noted E) is chosen by the user. One can directly perform actions or queries using N and E types, wrapping the access to the subject Graph. For instance, one can query which object E is between two nodes of N.
 

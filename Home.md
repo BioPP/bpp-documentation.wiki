@@ -22,13 +22,15 @@ A tutorial of programs from bppsuite and testnh : https://github.com/BioPP/bpp-d
 
 ## Doxies
 
-[bpp-core](https://pbil.univ-lyon1.fr/bpp-doc/bpp-core)
+[bpp-core](https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html)
 
-[bpp-seq](https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq)
+[bpp-seq](https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html)
 
-[bpp-phyl](https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl)
+[bpp-seq-omics](https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq-omics/html)
 
-[bpp-popgen](https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen)
+[bpp-phyl](https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html)
+
+[bpp-popgen](https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html)
 
 ## Description
 [Methods & Models](List-of-methods-and-models)
