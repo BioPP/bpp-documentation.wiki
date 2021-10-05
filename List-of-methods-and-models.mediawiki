@@ -293,15 +293,15 @@ Supported formats are here listed with there corresponding parser classes. It is
 | Contains structure information, although the current parser does not support this. This is the format used notably by PFam and RFam.
 |-
 | FastQ
-| <code>Fastq</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq-omics/html/classbpp_1_1Fastq.html Fastq]
 | bpp-seq-omics
 | yes
 | yes
 | yes
-| Quality scores are also imported. The parser returns <code>SequenceWithQuality</code> objects.
+| Quality scores are also imported. The parser returns [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/html/classbpp_1_1SequenceWithQuality.html SequenceWithQuality] objects.
 |-
 | Multiple Alignment Format (MAF)
-| <code>MafParser / OutputMafIterator</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq-omics/html/classbpp_1_1OutputMafIterator.html MafParser::OutputMafIterator]
 | bpp-seq-omics
 | yes
 | yes
