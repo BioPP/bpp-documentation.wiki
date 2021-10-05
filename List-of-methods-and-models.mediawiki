@@ -338,7 +338,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 
 == Substitution models ==
 
-These models can be used for pairwise distance estimation, likelihood estimation, sequence simulation, ancestral sequence reconstruction, etc.
+These models can be used for pairwise distance estimation, likelihood estimation, sequence simulation, ancestral sequence reconstruction, etc. The lists below may not be complete, please see the bppsuite documentation, or the bpp-phyl doxy files.
 
 
 
@@ -444,77 +444,77 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Jukes-Cantor model for proteins
-| style=white-space:nowrap | <code>JC69</code>
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1JCprot.html JCprot69]
 | style=white-space:nowrap | bpp-phyl
 | 
 | Jukes & Cantor (1969), Evolution of proteins molecules, 121-123 in Mammalian protein metabolism
 |
 |-
 | Dayhoff, Schwartz & Orcutt
-| <code>DSO78</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1DSO78.html DSO78]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/15483331 Kosiol & Goldman (2005)]
 |
 |-
 | Jones, Taylor & Thornton 1992
-| <code>JTT92</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1JTT92.html JTT92]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/1633570 Jones et al. (1992)]
 |
 |-
 | Whelan & Goldman 2001
-| <code>WAG01</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1WAG01.html WAG01]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/11319253 Whelan & Goldman (2001)]
 |
 |-
 | CAT model
-| 
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LGL08__CAT.html  LGL08_CAT]  
 | bpp-phyl
-| See LLG08 models
+| See LGL08 models
 | [http://www.ncbi.nlm.nih.gov/pubmed/15014145 Lartillot & Philippe (2004)]<br />[http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | Le & Gascuel 2008
-| <code>LG08</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LG08.html LG08]
 | bpp-phyl
 | mixture substitution model for proteins
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | EX2 model
-| <code>LLG08_EX2</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__EX2.html LLG08_EX2]
 | bpp-phyl
 | mixture model: buried/exposed sites
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | EX3 model
-| <code>LLG08_EX3</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__EX3.html LLG08_EX3]
 | bpp-phyl
 | mixture model: buried/intermediate/highly exposed sites
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | EH0 model
-| <code>LLG08_EHO</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__EH0.html LLG08_EH0]
 | bpp-phyl
 | mixture model: helix/elongated/other sites
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | UL2 model
-| <code>LLG08_UL2</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__UL2.html LLG08_UL2]
 | bpp-phyl
 | mixture of 2 models built by unsupervised method
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
 | UL3 model
-| <code>LLG08_UL3</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1LLG08__UL3.html LLG08_UL3]
 | bpp-phyl
 | mixture of 3 models, Q1, Q2, Q3 built by unsupervised method
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
@@ -522,7 +522,7 @@ These models can be used for pairwise distance estimation, likelihood estimation
 |-
 |}
 
-=== Substitution models for codon ===
+=== Substitution models for codons ===
 
 {| class="wikitable"
 |-
