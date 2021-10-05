@@ -534,105 +534,105 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Goldman & Yang 1994
-| style=white-space:nowrap | <code>GY94</code>
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1GY94.html GY94]
 | style=white-space:nowrap | bpp-phyl
 | uses biochemical distances between residues
 | [http://www.ncbi.nlm.nih.gov/pubmed/7968486 Goldman & Yang (1994)]
 |
 |-
 | Muse & Gaut 1994
-| <code>MG94</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1MG94.html MG94]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/7968485 Muse & Gaut (1994)]
 |
 |-
 | Yang & Nielsen 1998
-| <code>YN98</code>
+| https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YN98]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/9401352 Yang & Nielsen (1998)]
 |
 |-
 | M0 model
-| <code>YNGKP_M1</code>
+| https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YNGKP_M0]
 | bpp-phyl
-| homogenous YN98 class model
+| same as YN98 class model
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M1 model
-| <code>YNGKP_M1</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M1.html YNGKP_M1]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M2 model
-| <code>YNGKP_M2</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M2.html YNGKP_M2]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M3 model
-| <code>YNGKP_M3</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M3.html YNGKP_M3]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M7 model
-| <code>YNGKP_M7</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M7.html YNGKP_M7]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M8 model
-| <code>YNGKP_M8</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M8.html YNGKP_M8]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M8a model
-| <code>YNGKP_M8a</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M8a.html YNGKP_M8a]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | M10 model
-| <code>YNGKP_M10</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YNGP__M10.html YNGKP_M10]
 | bpp-phyl
 | mixture of YN98 class models
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
 |
 |-
 | RELAX model
-| <code>RELAX</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RELAX.html RELAX]
 | bpp-phyl
 | mixed model with 3 selection rates, raised to a power, to estimate relaxation of selection
 | [https://doi.org/10.1093/molbev/msu400 Joel et al (2014)]
 |
 |-
 | SENCA model
-| <code>SENCA</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1SENCA.html SENCA]
 | bpp-phyl
 | model with 3 layers of substitution to study AA selection and codon usage bias
 | [https://doi.org/10.1093/gbe/evw165 Pouyet et al (2016)]
 |
 |-
 | DFP model
-| <code>DFP07</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1DFP07.html DFP07]
 | bpp-phyl
 | model in which non-synonymous rates follow given amino-acids rates
 | [https://doi.org/10.1093/molbev/msl175 Doron-Fagenboim et al (2007)]
 |
 |-
 | Multiple substitution model
-| <code>KCM</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1KCM.html KCM]
 | bpp-phyl
 | model allowing multiple substitutions in a given register (or all), given position specific nucleotidic models.
 | [https://doi.org/10.1093/molbev/msu196 Zaheri et al (2014)]
