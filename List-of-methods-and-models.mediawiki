@@ -423,6 +423,13 @@ These models can be used for pairwise distance estimation, likelihood estimation
 | [http://www.ncbi.nlm.nih.gov/pubmed/7877488 Rzhetsky and Nei (1995)]
 |
 |-
+| style=white-space:nowrap | RN95∩L95
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RN95s.html RN95s]
+| bpp-phyl
+| Intersection of models RN95 and L95
+| [http://www.ncbi.nlm.nih.gov/pubmed/7723059 Lobry (1995)]
+|
+|-
 | Strand symmetric reversible model
 | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1SSR.html SSR]
 | bpp-phyl
@@ -520,6 +527,20 @@ These models can be used for pairwise distance estimation, likelihood estimation
 | [http://www.ncbi.nlm.nih.gov/pubmed/18852096 Le et al. (2008)]
 |
 |-
+| The Coala branch-heterogeneous amino-acid substitution model. 
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1Coala.html Coala]
+| bpp-phyl
+| [https://pubmed.ncbi.nlm.nih.gov/23475623/ Groussin et al. (2013)]
+| 
+|
+|-
+| Custom model
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1UserProteinSubstitutionModel.html UserProteinSubstitutionModel]
+| bpp-phyl
+| model customizable by user
+| 
+|
+|-
 |}
 
 === Substitution models for codons ===
@@ -548,14 +569,14 @@ These models can be used for pairwise distance estimation, likelihood estimation
 |
 |-
 | Yang & Nielsen 1998
-| https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YN98]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YN98]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/9401352 Yang & Nielsen (1998)]
 |
 |-
 | M0 model
-| https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YNGKP_M0]
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YN98.html YNGKP_M0]
 | bpp-phyl
 | same as YN98 class model
 | [http://www.ncbi.nlm.nih.gov/pubmed/10790415 Yang et al. (2000)]
@@ -631,7 +652,7 @@ These models can be used for pairwise distance estimation, likelihood estimation
 | [https://doi.org/10.1093/molbev/msl175 Doron-Fagenboim et al (2007)]
 |
 |-
-| Multiple substitution model
+| Multiple substitutions model
 | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1KCM.html KCM]
 | bpp-phyl
 | model allowing multiple substitutions in a given register (or all), given position specific nucleotidic models.
@@ -651,14 +672,14 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Tuffley & Steel 1998
-| style=white-space:nowrap | <code>TS98</code>
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1TS98.html TS98]
 | style=white-space:nowrap | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/9401352 Tuffley & Steel (1998)]
 |
 |-
 | Galtier 2001
-| <code>G2001</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1G2001.html G2001]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/11319270 Galtier (2001)]
@@ -678,35 +699,35 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | YpR
-| <code>YpR</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1YpR.html YpR]
 | bpp-phyl
 | Dinucleotides transition model
 | [http://www.ncbi.nlm.nih.gov/pubmed/18001806 Bérard et al. (2008)]
 |
 |-
-| style=white-space:nowrap | RN95∩L95
-| style=white-space:nowrap | <code>RN95s</code>
-| bpp-phyl
-| Intersection of models RN95 and L95
-| [http://www.ncbi.nlm.nih.gov/pubmed/7723059 Lobry (1995)]
-|
-|-
 | Rivas-Eddy
-| <code>RE08</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08.html RE08]
 | bpp-phyl
-| substitution model with gap characters
+| substitution model with gap characters, with specializations to [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08Nucleotide.html nucleotides], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08Protein.html proteins] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RE08Codon.html codons]
 | [http://www.ncbi.nlm.nih.gov/pubmed/18787703 Rivas & Eddy (2008)]
 |
 |-
-| Custom model
-| <code>UserProteinSubstitutionModel</code>
+| 2-states substitution model
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1BinarySubstitutionModel.html BinarySubstitutionModel]
 | bpp-phyl
-| model customizable by user
+| 
 | 
 |
 |-
-| 2-states substitution model
-| <code>BinarySubstitutionModel</code>
+| 2-states substitution model, alternate parameterization
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1TwoParameterBinarySubstitutionModel.html TwoParameterBinarySubstitutionModel]
+| bpp-phyl
+| 
+| 
+|
+|-
+| any states substitution model, with equi-probable sustitutions
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1EquiprobableSubstitutionModel.html EquiprobableSubstitutionModel]
 | bpp-phyl
 | 
 | 
