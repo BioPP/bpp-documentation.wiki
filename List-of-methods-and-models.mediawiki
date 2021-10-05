@@ -746,91 +746,91 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links / Notes
 |-
 | Alignment container for sequences with reference to groups (populations) identifiers. 
-| <code>PolymorphismSequenceContainer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1PolymorphismSequenceContainer.html PolymorphismSequenceContainer]
 | style=white-space:nowrap | bpp-popgen
 | 
 |
 |-
 | Container for allelic data
-| <code>PolymorphismMultiGContainer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1PolymorphismMultiGContainer.html PolymorphismMultiGContainer]
 | bpp-popgen
 | 
 |
 |-
 | Expected heterozygosity or Gene diversity
-| <code>SequenceStatistics / heterozygosity</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a8c14f9963fec851d34a38b3673e6d52e SequenceStatistics::heterozygosity]
 | bpp-popgen
 | style=white-space:nowrap | [http://www.sinauer.com/detail.php?id=9024 Weir (1996)]
 |
 |-
 | Genetic diversity estimator <math>\theta</math> of Watterson
-| <code>SequenceStatistics / watterson75</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a6a414ef8c342a6b65bd6fc2d52cc5d66 SequenceStatistics::watterson75]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/1145509 Watterson (1975)]
 | Also exist for synonymous and non-synonymous sites with functions : <code> watterson75Synonymous / watterson75NonSynonymous</code>
 |-
-| Mean nucleotide diversity estimator <math>\pi</math> of Tajima
-| <code>SequenceStatistics / tajima83</code>
+| Mean nucleotide diversity estimator pi of Tajima
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popge/html/classbpp_1_1SequenceStatistics.html#a3bdd075d542135a9eb8f75066927dd3f SequenceStatistics::tajima83]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov.gate1.inist.fr/pubmed/6628982 Tajima (1983)]
-| Also exist for synonymous and non-synonymous sites with functions : <code> piSynonymous / piNonSynonymous</code>
+| Also exist for synonymous and non-synonymous sites with functions : [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a94f7b4b7a9e68d1b65e6df4beb7e2971 piSynonymous] / [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#ad5c7e154165fd45a4fcc41e944b03406 piNonSynonymous]
 |-
 | Diversity estimator H of Fay and Wu
-| <code>SequenceStatistics / FayWu2000</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a208dda01f32b4a30fbf1edecb6c343e9 SequenceStatistics::FayWu2000]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/10880498 Fay and Wu (2000)]
 |
 |-
 | Haplotype number in the sample
-| <code>SequenceStatistics / DVK</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a09f2cbdaa7da0d01961c3d2ca6a9fdff SequenceStatistics::DVK]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/9917213 Depaulis and Veuille (1998)]
 |
 |-
 | Haplotype diversity in the sample
-| <code>SequenceStatistics / DVH</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a1fc1a2e1d36dc3b5992ec598776ab5d5 SequenceStatistics::DVH]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/9917213 Depaulis and Veuille (1998)]
 |
 |-
 | Scaled recombination parameter (C = 4Nr)
-| <code>SequenceStatistics / hudson87</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a1077f9b536b31169229051171b585f6d SequenceStatistics::hudson87]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/3443297 Hudson (1987)]
 |
 |-
 | McDonald-Kreitman contingency table
-| <code>SequenceStatistics / MKtable</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a7cdaa51c220c6cb5a62ca5f31c6cd57b SequenceStatistics::MKtable]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/1904993 McDonald and Kreitman (1991)]
 |
 |-
 | Neutrality-index (NI)
-| <code>SequenceStatistics / neutralityIndex</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#aff571424141f28e85d86610ddcd42562 SequenceStatistics::neutralityIndex]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/8754210 Rand and Kann (1996)]
 |
 |-
 | Tajima's D
-| <code>SequenceStatistics / tajimaDSS and tajimaDTNM</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#ac4e9ccf92adff160ca7ec7dcac6add96 SequenceStatistics::tajimaDSS ] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a163813a1fd4cb594dcf0c5ea2a3164b7 tajimaDTNM]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/2599369 Tajima (1989)]
 | <code> tajimaDSS </code> is the calculation using the number of polymorphic (segregating) sites and <code> tajimaDTNM </code> is the calculation using the total number of mutation.
 |-
 | Fu and Li (1993) statistics D, D*, F and F*
-| <code>SequenceStatistics / fuliD, fuliDstar, fuliF and fuliFstar</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a2678f2b265d9295340931b4041f99c3b SequenceStatistics::fuliD], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a02160e49311591e2defcdebb5b334395 SequenceStatistics::fuliDstar], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#afc443e289d6a19f4f1ec9d0aec24f2aa SequenceStatistics::fuliF] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#ad3517ce802001f728935de3c99eb9423 SequenceStatistics::fuliFstar]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/8454210 Fu and Li (1993)]
 | 
 |-
 | Fst from frequencies at polymorphic sites
-| <code>SequenceStatistics / FstHudson92</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1SequenceStatistics.html#a208509030beaeb12dfa1b39c63d6307e SequenceStatistics::FstHudson92]
 | bpp-popgen
 | [http://www.ncbi.nlm.nih.gov/pubmed/1427045 Hudson, Slatkin, Maddison (1992)]
 | Taken from eq. 3 of Hudson, Slatkin and Maddison (1992)
 |-
 | F statistics of Weir and Cockerham (including Fit, Fis and Fst)
-| <code>MultilocusGenotypeStatistics / getAllelesFstats</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-popgen/html/classbpp_1_1MultilocusGenotypeStatistics.html#a98010b96ad5af2533bff090f745d4c8e MultilocusGenotypeStatistics::getAllelesFstats]
 | bpp-popgen
 | [http://people.virginia.edu/~pdf8z/Site/Readings/Entries/2010/2/26_Weir_and_Cockerham_files/WEIR_1984_Evolution.pdf Weir and Cockerham (1984)]
 | 
