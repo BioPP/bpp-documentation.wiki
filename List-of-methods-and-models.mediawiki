@@ -849,22 +849,22 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! References / Links / Notes
 |-
 | Matrix storage and manipulation
-| <code>Matrix</code>, <code>RowMatrix</code>, <code>LinearMatrix</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1Matrix.html Matrix], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1RowMatrix.html RowMatrix], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1LinearMatrix.html LinearMatrix]
 | bpp-core
-| <code>Matrix</code> is the interface (template class according to scalar type). Currently two implementation exist.
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1Matrix.html Matrix] is the interface (template class according to scalar type). Currently two implementation exist.
 |-
 | Matrix operations
-| <code>MatrixTools</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1MatrixTools.html MatrixTools]
 | bpp-core
 | Include addition, multiplication, scaling, transposition, Hadamar product, Kronecker sum, power, exponentiation, inversion, Taylor series, etc.
 |-
 | Eigen values
-| <code>EigenValue</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1EigenValue.html EigenValue]
 | bpp-core
 | Compute eigen values and vectors.
 |-
 | LU decomposition
-| <code>LUDecomposition</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1LUDecomposition.html LUDecomposition]
 | bpp-core
 |
 |-
@@ -882,17 +882,17 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! References / Links / Notes
 |-
 | Two points method
-| <code>TwoPointsNumericalDerivative</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1TwoPointsNumericalDerivative.html TwoPointsNumericalDerivative]
 | bpp-core
 | Only first order derivatives are supported.
 |-
 | Three points method
-| <code>ThreePointsNumericalDerivative</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1ThreePointsNumericalDerivative.html ThreePointsNumericalDerivative]
 | bpp-core
 | First and second order derivatives, as well as cross derivatives are supported.
 |-
 | Five points method
-| <code>FivePointsNumericalDerivative</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1FivePointsNumericalDerivative.html FivePointsNumericalDerivative]
 | bpp-core
 | First and second order derivatives are implemented, but no cross derivatives.
 |-
@@ -908,17 +908,17 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! References / Links / Notes
 |-
 | Transform parameters defined on a,b to parameters defined on -inf, +inf, were a or b can also be infinite
-| <code>bpp::ReparametrizationFunctionWrapper</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1ReparametrizationFunctionWrapper.html bpp::ReparametrizationFunctionWrapper]
 | bpp-core
 |
 |-
 | Get first order derivatives of transformed function
-| <code>bpp::ReparametrizationDerivableFirstOrder</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1ReparametrizationDerivableFirstOrderWrapper.html bpp::ReparametrizationDerivableFirstOrder]
 | bpp-core
 |
 |-
 | Get second order derivatives of transformed function
-| <code>bpp::ReparametrizationDerivableSecondOrder</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1ReparametrizationDerivableSecondOrderWrapper.html bpp::ReparametrizationDerivableSecondOrder]
 | bpp-core
 |
 |-
@@ -934,57 +934,57 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! References / Links / Notes
 |-
 | Golden section
-| <code>bpp::GoldenSectionSearch</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1GoldenSectionSearch.html bpp::GoldenSectionSearch]
 | style=white-space:nowrap | bpp-core
 |
 |-
 | Brent
-| <code>bpp::BrentOneDimension</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1BrentOneDimension.html bpp::BrentOneDimension]
 | bpp-core
 |
 |-
 | Newton (1D)
-| <code>bpp::NewtonOneDimension</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1NewtonOneDimension.html bpp::NewtonOneDimension]
 | bpp-core
 |
 |-
 | Downhill simplex
-| <code>bpp::DownhillSimplexMethod</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1DownhillSimplexMethod.html bpp::DownhillSimplexMethod]
 | bpp-core
 |
 |-
 | Powell
-| <code>bpp::PowellMultiDimensions</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1PowellMultiDimensions.html bpp::PowellMultiDimensions]
 | bpp-core
 |
 |-
 | Conjugate gradient
-| <code>bpp::ConjugateGradientMultidimensions</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1ConjugateGradientMultiDimensions.html bpp::ConjugateGradientMultidimensions]
 | bpp-core
 |
 |-
 | Broyden–Fletcher–Goldfarb–Shanno
-| <code>bpp::BfgsMultiDimensions</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1BfgsMultiDimensions.html bpp::BfgsMultiDimensions]
 | bpp-core
 |
 |-
 | Brent on each dimension
-| <code>bpp::SimpleMultiDimensions</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1SimpleMultiDimensions.html bpp::SimpleMultiDimensions]
 | bpp-core
 |
 |-
 | Newton on each dimension
-| <code>bpp::SimpleNewtonMultiDimensions</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1SimpleNewtonMultiDimensions.html bpp::SimpleNewtonMultiDimensions]
 | bpp-core
 |
 |-
 | Combination of methods
-| <code>bpp::MetaOptimizer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-core/html/classbpp_1_1MetaOptimizer.html bpp::MetaOptimizer]
 | bpp-core
 | This special optimizer allow you to define which parameter should be optimized with which optimizer. The Meta-optimizer with the iterate over all optimizers untill global convergence.
 |-
 | PseudoNewton, dedicated to phylogenetic likelihood function.
-| <code>bpp::PseudoNewtonOptimizer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/html/classbpp_1_1PseudoNewtonOptimizer.html bpp::PseudoNewtonOptimizer]
 | bpp-phyl
 | This method implements the Newton-Raphson in multi-dimensions, yet ignoring the cross derivatives. The method implements backward moves in case of likelihood increase (Flesenstein-Churchill's correction, see [https://groups.google.com/d/msg/biopp-help-forum/QuSWbAjTdc0/aUUHzQFlB2gJ]).
 |-
