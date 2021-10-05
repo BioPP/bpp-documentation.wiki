@@ -136,43 +136,43 @@ Here is a list of methods available in the Bio++ libraries, with appropriate cla
 ! References / Links / Notes
 |-
 | Append containers
-| <code>bpp::SequenceContainerTools::append</code>,
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html#a912994158ccd22139db365bea5a0051c bpp::SequenceContainerTools::append]
 | style=white-space:nowrap | bpp-seq
 | no
 |
 |-
 | Merge containers
-| <code>bpp::SequenceContainerTools::merge</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html#ab4b753074ea8e3efeab84b3ae6177895 bpp::SequenceContainerTools::merge]
 | bpp-seq
 | no
 |
 |- 
 | Convert container type / alphabet, extract specific positions / sequences
-| <code>bpp::SequenceContainerTools</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html bpp::SequenceContainerTools]
 | bpp-seq
 | no
 | Several methods available, check the API documentation for details
 |-
 | Compute frequencies, GC content, etc.
-| <code>bpp::SequenceContainerTools::getCounts</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SequenceContainerTools.html#a2891be5fa321157adb29b9cdfb6cb492 bpp::SequenceContainerTools::getCounts]
 | bpp-seq
 | no
 | Several methods available, check API documentation of the class.
 |-
 | Filter sites according to gap and unresolved character content
-| <code>bpp::SiteContainerTools</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html bpp::SiteContainerTools]
 | bpp-seq
 | yes
 | Several methods available, check API documentation of the class.
 |-
 | Get consensus sequence
-| <code>bpp::SiteContainerTools::getConsensus</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#ad69b6dc2728abc7ce2aa28c60eb96a02 bpp::SiteContainerTools::getConsensus]
 | bpp-seq
 | yes
 |
 |-
 | Sample or bootstrap sites
-| <code>bpp::SiteContainerTools::sampleSites</code>, <code>bpp::SiteContainerTools::bootstrapSites</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#aa98da937296e18ddabdf384847bb2a9b bpp::SiteContainerTools::sampleSites], [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#a2b4c4e0b8b675a8fe604d3b8454f470b bpp::SiteContainerTools::bootstrapSites]
 | bpp-seq
 | yes
 |
