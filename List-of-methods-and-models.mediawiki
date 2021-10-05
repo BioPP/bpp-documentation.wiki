@@ -27,22 +27,22 @@ Here is a list of methods available in the Bio++ libraries, with appropriate cla
 |
 |-
 | Simple container of sequences
-| <code>VectorSequenceContainer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1VectorSequenceContainer.html VectorSequenceContainer]
 | bpp-seq
 | Provides access and edit by id and by index
 |-
 | Alignment container, optimized for sequence access
-| <code>AlignedSequenceContainer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1AlignedSequenceContainer.html AlignedSequenceContainer]
 | bpp-seq
 | Sequence access is <math>O(1)</math>, site access is <math>O(n)</math>, where n is the number of sequences.
 |-
 | Alignment container, optimized for site access
-| <code>VectorSiteContainer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1VectorSiteContainer.html VectorSiteContainer]
 | bpp-seq
 | Sequence access is <math>O(l)</math>, site access is <math>O(1)</math>, where l is the number of sites.
 |-
 | Alignment container, optimized for memory usage
-| <code>CompressedVectorSiteContainer</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1CompressedVectorSiteContainer.html CompressedVectorSiteContainer]
 | bpp-seq
 | Same efficiency as <code>VectorSiteContainer</code>, yet with reduced memory footprint. Sequence edition is not possible, and meta information such as original position  or any inherited attribute is lost.
 |-
