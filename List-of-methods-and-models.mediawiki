@@ -1,4 +1,4 @@
-Here is a list of methods available in the Bio++ libraries, with appropriate class/function names, links and references!
+Here is a short list of methods available in the Bio++ libraries, with appropriate class/function names, links and references!
 
 == Sequence analysis ==
 
@@ -178,13 +178,13 @@ Here is a list of methods available in the Bio++ libraries, with appropriate cla
 |
 |-
 | Compute similarity matrix
-| <code>SiteContainerTools::computeSimilarityMatrix</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#ae2428ad4089f9339402bf407327bc293 SiteContainerTools::computeSimilarityMatrix]
 | bpp-seq
 | yes
 |
 |-
 | Compare alignments
-| <code>bpp::SiteContainerTools::getColumnScores</code> and <code>bpp::SiteContainerTools::getSumOfPairsScores</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#a39e9a2818f7dcb8ad69a71d339b7ef2f bpp::SiteContainerTools::getColumnScores] and [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1SiteContainerTools.html#a8fa79c72e80ae906e4508553a2fac1aa bpp::SiteContainerTools::getSumOfPairsScores]
 | bpp-seq
 | yes
 | These scores are used in the Heads-or-Tails or Guidance methods to assess alignment reliability.
@@ -204,8 +204,8 @@ Supported formats are here listed with there corresponding parser classes. It is
 ! Streaming
 ! References / Links / Notes
 |-
-| Fasta
-| <code>Fasta</code>
+| Probabilistic Fasta
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Pasta.html Pasta]
 | style=white-space:nowrap | bpp-seq
 | yes
 | yes
@@ -213,7 +213,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Mase
-| <code>Mase</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Mase.html Mase]
 | bpp-seq
 | yes
 | yes
@@ -221,7 +221,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Clustal
-| <code>Clustal</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Clustal.html Clustal]
 | bpp-seq
 | yes
 | yes
@@ -229,7 +229,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip sequential
-| <code>Phylip</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -237,7 +237,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip interleaved
-| <code>Phylip</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -245,7 +245,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip sequential, extended (for PAML and PhyML)
-| <code>Phylip</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -253,7 +253,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Phylip interleaved, extended (for PAML and PhyML)
-| <code>Phylip</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Phylip.html Phylip]
 | bpp-seq
 | yes
 | yes
@@ -261,7 +261,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | Nexus
-| <code>NexusIOSequence</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1NexusIOSequence.html NexusIOSequence]
 | bpp-seq
 | yes
 | no
@@ -269,7 +269,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 |
 |-
 | GenBank
-| <code>GenBank</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1GenBank.html GenBank]
 | bpp-seq
 | yes
 | no
@@ -277,7 +277,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 | Only raw sequences are imported, annotations are ignored.
 |-
 | DCSE
-| <code>DCSE</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1DCSE.html DCSE]
 | bpp-seq
 | yes
 | no
@@ -285,7 +285,7 @@ Supported formats are here listed with there corresponding parser classes. It is
 | Format used by the Dedicated Comparative Sequence Editor, which could encode RNA secondary structure. Does not seem to be maintained anymore?
 |-
 | Stockholm
-| <code>Stockholm</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-seq/classbpp_1_1Stockholm.html Stockholm]
 | bpp-seq
 | no
 | yes
@@ -321,13 +321,13 @@ Supported formats are here listed with there corresponding parser classes. It is
 ! Links
 |-
 | Neighbor Joining
-| <code>NeighborJoining</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1NeighborJoining.html NeighborJoining]
 | bpp-phyl
 | [http://www.ncbi.nlm.nih.gov/pubmed/3104615 Saitou and Nei (1986)]
 |
 |-
 | BioNJ
-| <code>BioNJ</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1BioNJ.html BioNJ]
 | bpp-phyl
 | [http://www.ncbi.nlm.nih.gov/pubmed/9254330 Gascuel (1997)]
 |
@@ -354,70 +354,77 @@ These models can be used for pairwise distance estimation, likelihood estimation
 ! Links
 |-
 | Jukes-Cantor model for nucleotides
-| style=white-space:nowrap | <code>JC69</code>
+| style=white-space:nowrap | [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1JCnuc.html JCnuc]
 | style=white-space:nowrap | bpp-phyl
 | 
 | Jukes & Cantor (1969), Evolution of proteins molecules, 121-123 in Mammalian protein metabolism
 |
 |-
 | Kimura 1980
-| <code>K80</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1K80.html K80]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/6928979 Kimura (1980)]
 |
 |-
+| Felsenstein 1981
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1F81.html F81]
+| bpp-phyl
+| 
+| Felsenstein J. (1981), J Mol Evol. 1981;17(6):368-76. 
+|
+|-
 | Felsenstein 1984
-| <code>F84</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1F84.html F84]
 | bpp-phyl
 | 
 | Felsenstein (1984), Phylip version 2.6
 |
 |-
 | Hasegawa, Kishino & Yano 1985
-| <code>HKY85</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1HKY85.html HKY85]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/3934395 Hasegawa et al. (1985)]
 |
 |-
 | Tamura 92
-| <code>T92</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1T92.html T92]
 | bpp-phyl
 | for strong transition-transversion and G+C content biases
 | [http://www.ncbi.nlm.nih.gov/pubmed/1630306 Tamura (1992)]
 |
 |-
 | Tamura & Nei 1993
-| <code>TN93</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1TN93.html TN93]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/8336541 Tamura & Nei (1993)]
 |
 |-
 | General Time-Reversible substitution model
-| <code>GTR</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1GTR.html GTR]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/8064867 Yang (1994)]
 |
 |-
 | Lobry 1995
-| <code>L95</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1L95.html L95]
 | bpp-phyl
 | No-strand bias
 | [http://www.ncbi.nlm.nih.gov/pubmed/7723059 Lobry (1995)]
 |
 |-
 | Rhetsky & Nei 1995
-| <code>RN95</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1RN95.html RN95]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/7877488 Rzhetsky and Nei (1995)]
 |
 |-
 | Strand symmetric reversible model
-| <code>SSR</code>
+| [https://pbil.univ-lyon1.fr/bpp-doc/bpp-phyl/classbpp_1_1SSR.html SSR]
 | bpp-phyl
 | 
 | [http://www.ncbi.nlm.nih.gov/pubmed/17319744 Hobolth et al. (2007)]
