@@ -8,7 +8,9 @@ Welcome to the bpp-documentation wiki!
 
 ## [BppSuite](https://github.com/BioPP/bppsuite/tree/newlik)
 
-Direct access to bppsuite manual : https://github.com/BioPP/bppsuite/releases/latest/download/bppsuite.html
+Direct access to bppsuite [manual](https://github.com/BioPP/bppsuite/releases/latest/download/bppsuite.html)
+
+And many [examples](https://github.com/BioPP/bppsuite/tree/master/Examples)
 
 ## [TestNH](https://github.com/BioPP/testnh/tree/newlik)
 
