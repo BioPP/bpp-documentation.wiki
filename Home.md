@@ -10,11 +10,13 @@ Welcome to the bpp-documentation wiki!
 
 Direct access to bppsuite [manual](https://github.com/BioPP/bppsuite/releases/latest/download/bppsuite.html)
 
-And many [examples](https://github.com/BioPP/bppsuite/tree/master/Examples)
+And many [examples](https://github.com/BioPP/bppsuite/tree/newlik/Examples)
 
 ## [TestNH](https://github.com/BioPP/testnh/tree/newlik)
 
-Direct access to testnh manual : https://github.com/BioPP/testnh/releases/latest/download/testnh.html
+Direct access to testnh [manual](https://github.com/BioPP/testnh/releases/latest/download/testnh.html)
+
+And many [examples](https://github.com/BioPP/testnh/tree/newlik/Examples)
 
 ## [Tutorial](https://github.com/BioPP/bpp-documentation/tree/newlik/Tutorial)
 
