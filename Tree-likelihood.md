@@ -7,6 +7,9 @@ Since Bio++ v3, all likelihood calculations are performed in a data flow, throug
  
 The PhyloLikelihoods classes allow you to compute the likelihood of one or several data sets, according to one or several substitution processes. Each computation (process,data) involves a specific LikelihoodCalculationSingleProcess, and several objects will share similar objects from the DataFlow in they are in the same Context. In Bio++, this process is described in a class implementing the SubstitutionProcess interface, described in the next section.
 
+All parameters from the SubstitutionProcess are COPIED in a DataFlow Context when used in a LikelihoodCalculationSingleProcess. So when the
+values of those DF parameters are changed (for example during an optimization process), the original parameters are NOT changed. To access to the new values, it is necessary to get them through the LikelihoodCalculationSingleProcess.
+
 ## Substitution process
 
 The substitution process describes how sequences evolve along a phylogenetic tree. Several types of modeling are supported, via distinct implementations, which all share the same SubstitutionProcess interface. Whatever the complexity of the process, it will always require a phylogenetic tree to be provided. In Bio++, trees are implemented in the PhyloTree class. Such trees can have branch lengths, which are actually parameters of the substitution process. To ease the manipulation of these parameters, the SubstitutionProcess classes require a ParametrizableTree object, which can be instanciated from a TreeTemplate object:
