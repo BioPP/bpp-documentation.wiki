@@ -8,7 +8,21 @@ Since Bio++ v3, all likelihood calculations are performed in a data flow, throug
 The PhyloLikelihoods classes allow you to compute the likelihood of one or several data sets, according to one or several substitution processes. Each computation (process,data) involves a specific LikelihoodCalculationSingleProcess, and several objects will share similar objects from the DataFlow in they are in the same Context. In Bio++, this process is described in a class implementing the SubstitutionProcess interface, described in the next section.
 
 All parameters from the SubstitutionProcess are COPIED in a DataFlow Context when used in a LikelihoodCalculationSingleProcess. So when the
-values of those DF parameters are changed (for example during an optimization process), the original parameters are NOT changed. To access to the new values, it is necessary to get them through the LikelihoodCalculationSingleProcess.
+values of those DF parameters are changed (for example during an optimization process), the original parameters are NOT changed. To access to the new values, it is necessary to get them through the LikelihoodCalculationSingleProcess. As so, the getSubstitutionProcess() method in LikelihoodCalculationSingleProcess accesses to the constant SubstitutionProcess, which parameters are not updated during the optimization. 
+To update it, it has to be done explicitly. For example:
+
+```C++
+
+Context context;
+
+auto process=std::make_shared<RateAcrossSitesSubstitutionProcess>(model, rDist, partree.release());
+auto lik = std::make_shared<LikelihoodCalculationSingleProcess>(context, *aln, *process);
+PhyloLikelihood* treeLik = new SingleProcessPhyloLikelihood(context, lik);
+
+treeLik = PhylogeneticsApplicationTools::optimizeParameters(treeLik, treeLik->getParameters(), bpppopstats.getParams(), "", true, true, 2);
+
+process->matchParametersValues(lik->getParameters());
+```
 
 ## Substitution process
 
