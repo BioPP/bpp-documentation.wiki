@@ -16,7 +16,7 @@ And many [examples](https://github.com/BioPP/bppsuite/tree/newlik/Examples)
 
 Direct access to testnh [manual](https://github.com/BioPP/testnh/releases/latest/download/testnh.html)
 
-And many [examples](https://github.com/BioPP/testnh/tree/newlik/Examples)
+And many [examples](https://github.com/BioPP/testnh/tree/newlik/examples)
 
 ## [Tutorial](https://github.com/BioPP/bpp-documentation/tree/newlik/Tutorial)
 
