@@ -38,22 +38,21 @@ Bio++ is designed in an extensible object-oriented way, in the C++ language.
   <li>Parsimony (NNI)</li>
   <li>Distance matrices estimation and I/O to files in Phylip format.</li>
   <li>Distance methods: (U/W)PGMA, NJ, BioNJ.</li>
-  <li>Maximum likelihood (NNI, including a PhyML-like algorithm).</li>
-  <li>Mixed distance/ML tree reconstruction (iterative approaches).</li>
+  <li>Maximum likelihood.</li>
   <li>Tree consensus methods, bipartitions, bootstrap value computations.</li>
 </ul>
 -->
 
 <h4>Substitution models</h4>
 <ul>
-  <li>Nucleotide models: JC, K80, T92, F84, HKY85, TN93, GTR.</li>
+  <li>Nucleotide models: JC, K80, T92, F84, HKY85, TN93, GTR, L95, RN95, RN95s</li>
   <li>Protein models: JC, DSO78, JTT92, Coala, LG08, LG10 set of models, LLG08, LGL08 CAT set of models, WAG01 + any PAML-formated model description, with possibility to estimate equilibrium frequencies.</li>
   <li>Codon models: MG94, YN98, GY94, DFP07, RELAX, SENCA, CORA, KCM9, KCM17 + models from PAML suite + user-defined + others "a la carte".</li>
   <li>Word or codon models with multiple substitutions of many kinds.</li>
   <li>Markov modulated (aka covarion models) TS98 and Gal01</li>
   <li>Mixed models, including PAML's M1, M2, M3, M7, M8, M10, protein models LGL08 CAT, LLG08, and any mixture of values from a or several  parameters in a model, and any mixture of several models.</li>
   <li>Models with compulsory substitutions (of any kind, or from a given set of possible substitutions) on branches, built on the basis of "simple" models.</li>
-  <li>Extension of "simple" models with specific rate multiplicators for given sets of substitutions.</li>
+  <li>Extension of "simple" models with specific rate multipliers for given sets of substitutions.</li>
   <li>Model including gaps RE08</li>
   <li>Models on discrete numeric alphabets, Binary model, Equiprobable model
 </ul>
