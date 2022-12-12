@@ -1,6 +1,6 @@
 Welcome to the bpp-documentation wiki!
 
-# [Presentation of Bio++](The-Bio-plus-plus--Project)
+# [Presentation of Bio++](https://github.com/BioPP/bpp-documentation/wiki/The-Bio-plus-plus--Project)
 
 # [Installation](https://github.com/BioPP/bpp-documentation/wiki/Installation)
 
