@@ -63,7 +63,7 @@ All desired components must be compiled and installed successively, starting wit
 cd bpp-core
 mkdir build
 cd build
-cmake -B. -S.. -DCMAKE_INSTALL_PREFIX=$HOME/.local # prepare compilation
+cmake -B . -S .. -DCMAKE_INSTALL_PREFIX=$HOME/.local # prepare compilation
 make # compile
 make install # move files to the installation directory
 </pre>
