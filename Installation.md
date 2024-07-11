@@ -7,9 +7,9 @@ How to install Bio++.
 Bio++ 3.0 packages (<tt>libbpp-core</tt>, <tt>libbpp-seq</tt>, etc.) are available in the Debian Testing repositories (and are subsequently transferred to Debian Stable and Ubuntu). They can be installed using your usual package/program manager.
 
   
-#=== RPM packages ===
+`=== RPM packages ===`
 
-#RPM packages (version >= 2.0.3) are available at [http://download.opensuse.org/repositories/home:/jdutheil:/ http://download.opensuse.org/repositories/home:/jdutheil:].
+`RPM packages (version >= 2.0.3) are available at [http://download.opensuse.org/repositories/home:/jdutheil:/ http://download.opensuse.org/repositories/home:/jdutheil:].`
 
 === MacOS X ===
 
