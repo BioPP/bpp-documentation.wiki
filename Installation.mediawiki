@@ -15,6 +15,17 @@ brew tap jydu/homebrew-biopp
 </code>
 Each library is available as <tt>libbpp-core</tt>, <tt>libbpp-seq</tt>, etc. together with the <tt>bppsuite</tt> programs.
 
+=== Apptainer ===
+
+An apptainer image of all libraries and binaries of bpp (including testnh) is available on
+[https://pbil.univ-lyon1.fr/bpp-doc/bppall.sif pbil].
+
+An easy way to use this container is to open a shell in it, and then all binaries are available:
+
+<code>
+apptainer shell bppall.sif 
+</code>
+
 === Compiling from source ===
 
 Compiling from source is necessary when superuser rights are not available or to install Bio++ to a non-standard location (useful when several Bio++ versions coexist on a system).
@@ -31,12 +42,15 @@ cmake
 </source>
 
 
-Installing Bio++ in a custom location greatly helps in compiling and running different programs depending on different Bio++ versions. This section therefore demonstrates how to download the sources in <tt>$HOME/devel/bpp</tt> and install the libraries in <tt>$HOME/.local/lib</tt> and <tt>$HOME/.local/bin</tt>.
+Installing Bio++ in a custom location greatly helps in compiling and running different programs depending on different Bio++ versions. This section therefore shows how to download the sources in directory <tt>$HOME/devel/bpp</tt> and install the libraries in <tt>$HOME/.local/lib</tt> and <tt>$HOME/.local/bin</tt>.
+
+=== Setting up the source direcory ===
 
 We start by creating the directory :
 <pre>
 PROJECTDIR=$HOME/devel/bpp/
 mkdir -p $PROJECTDIR/
+cd $PROJECTDIR/
 </pre>
 
 === Getting the source files ===
@@ -54,7 +68,7 @@ git clone https://github.com/BioPP/bpp-phyl
 git clone https://github.com/BioPP/bppsuite
 </pre>
 
-At this point the <tt>bpp</tt> directory should contain five subdirectories.
+At this point the <tt>$HOME/devel/bpp</tt> directory should contain five subdirectories.
 
 === Compiling and installing ===
 
