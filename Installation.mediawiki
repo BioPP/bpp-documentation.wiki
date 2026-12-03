@@ -18,7 +18,7 @@ Each library is available as <tt>libbpp-core</tt>, <tt>libbpp-seq</tt>, etc. tog
 === Apptainer ===
 
 An apptainer image of all libraries and binaries of bpp (including testnh) is available on
-[https://pbil.univ-lyon1.fr/bpp-doc/bpp.sif pbil].
+[https://pbil.univ-lyon1.fr/bpp-doc/images/bpp.sif pbil].
 
 An easy way to use this container is to open a shell in it, and then all binaries are available:
 
